@@ -1,4 +1,4 @@
-import { readFile, mkdtemp, rm } from 'node:fs/promises';
+import { readFile, mkdtemp, rm, realpath } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import os from 'node:os';
@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 
 const npmCli = process.env.npm_execpath;
 if (!npmCli) throw new Error('Run this script with npm run check:pack');
-const temporary = await mkdtemp(path.join(os.tmpdir(), 'techdou-pack-'));
+const temporary = await mkdtemp(path.join(await realpath(os.tmpdir()), 'techdou-pack-'));
 function npm(args, cwd = process.cwd()) {
   const result = spawnSync(process.execPath, [npmCli, ...args], { cwd, env: { ...process.env, TECHDOU_HOME: path.join(temporary, 'catalog-cache') }, encoding: 'utf8', windowsHide: true, timeout: 120_000 });
   if (result.error) throw result.error;

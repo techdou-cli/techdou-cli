@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, rm, writeFile, readFile, mkdir, symlink, readdir } from 'node:fs/promises';
+import { mkdtemp, rm, writeFile, readFile, mkdir, symlink, readdir, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { installBatch, readState, removeSkill, targetRoot, withLock } from '../src/store.js';
@@ -8,7 +8,8 @@ import { status, update, install } from '../src/manager.js';
 import { prepared, COMMIT_A, COMMIT_B, FakeClient } from './fixture.js';
 
 async function temp(t) {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'techdou-test-'));
+  // macOS exposes /var as a system link; fixtures must use its real temp path.
+  const root = await mkdtemp(path.join(await realpath(os.tmpdir()), 'techdou-test-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   return root;
 }

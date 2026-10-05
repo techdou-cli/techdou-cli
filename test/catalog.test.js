@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, rm, writeFile, readFile } from 'node:fs/promises';
+import { mkdtemp, rm, writeFile, readFile, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { bundledCatalog, loadCatalog, filterProjects, resolveProject, refreshCatalog } from '../src/catalog.js';
@@ -25,7 +25,7 @@ function scanningClient(repositories, trees = {}, blobs = {}) {
 function entry(file, sha = COMMIT_A) { return { path: file, sha, size: 100, type: 'blob', mode: '100644' }; }
 
 async function temp(t) {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'techdou-catalog-'));
+  const root = await mkdtemp(path.join(await realpath(os.tmpdir()), 'techdou-catalog-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   await writeFile(path.join(root, 'catalog.json'), JSON.stringify({ ...bundle, projects: bundle.projects.map((p) => ({ ...p, discovery: { status: 'complete', pushedAt: PUSHED, branch: 'main', warnings: [] } })) }));
   return root;

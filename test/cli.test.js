@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, rm, readFile, writeFile, mkdir } from 'node:fs/promises';
+import { mkdtemp, rm, readFile, writeFile, mkdir, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { run, parseArgs } from '../src/cli.js';
@@ -10,7 +10,7 @@ import { bundledCatalog } from '../src/catalog.js';
 import { CliError } from '../src/errors.js';
 
 async function temp(t) {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'techdou-cli-'));
+  const root = await mkdtemp(path.join(await realpath(os.tmpdir()), 'techdou-cli-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   return root;
 }
