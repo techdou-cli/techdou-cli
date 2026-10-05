@@ -1,0 +1,46 @@
+{
+  "name": "techdou",
+  "version": "0.2.0",
+  "description": "TechDou 开源 Agent Skill 管理与维护 CLI：发现、安装、检查、更新和卸载",
+  "type": "module",
+  "bin": {
+    "techdou": "bin/techdou.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "catalog/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/archive.test.js test/skill.test.js test/store.test.js test/github.test.js test/catalog.test.js test/cli.test.js test/discovery.test.js",
+    "check": "node scripts/check.js",
+    "check:pack": "node scripts/check-pack.js",
+    "prepublishOnly": "npm run check && npm test && npm run check:pack"
+  },
+  "keywords": [
+    "agent",
+    "skills",
+    "cli",
+    "codex",
+    "claude",
+    "techdou"
+  ],
+  "license": "MIT",
+  "author": "TechDou",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techdou/techdou-cli.git"
+  },
+  "homepage": "https://github.com/techdou/techdou-cli#readme",
+  "bugs": {
+    "url": "https://github.com/techdou/techdou-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
