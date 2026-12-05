@@ -3,7 +3,7 @@
 TechDou 开源 Agent Skill 的管理与维护工具。发现、安装和更新 [techdou](https://github.com/techdou) 的公开技能，记录安装来源与版本，检查本地修改，并安全卸载。
 
 - 默认安装到共享技能目录 `~/.agents/skills`。
-- 内置 38 个技能仓库，支持仓库短名、技能名称和 GitHub URL。
+- 内置 42 个技能仓库，支持仓库短名、技能名称和 GitHub URL。
 - 支持 Codex、Claude Code、Cursor、WorkBuddy、OpenCode 的目标目录及自定义路径。
 - Node.js 22+，无第三方运行依赖。技能下载本身无需 Git。
 - 提供 JSON 输出，便于 AI Agent 和脚本调用。
@@ -79,7 +79,7 @@ techdou update --check --json
 
 ## 技能目录与自动收录
 
-首版内置 [38 个指定技能仓库](catalog/projects.json)。安装文件夹名称取 `SKILL.md` 的 `name`，例如 `agnes-ai-generation-skill` 仓库安装为 `agnes-ai-generation`。
+内置 [42 个核对过的技能仓库](catalog/projects.json)。安装文件夹名称取 `SKILL.md` 的 `name`，例如 `agnes-ai-generation-skill` 仓库安装为 `agnes-ai-generation`。
 
 后续自动加入技能列表的新仓库必须同时满足：
 

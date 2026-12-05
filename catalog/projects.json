@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-10-05T02:56:40.274Z",
-  "source": "User authoritative 38-skill manifest 2026-10-05 + verified GitHub skill entry structure",
+  "generatedAt": "2026-12-05T12:44:16.135Z",
+  "source": "Verified standalone public skills",
   "projects": [
     {
       "id": "techdou/agnes-ai-generation-skill",
@@ -15,6 +15,7 @@
         {
           "name": "agnes-ai-generation",
           "path": "",
+          "version": "1.3.0",
           "warnings": [
             "credentials_may_be_required"
           ]
@@ -26,7 +27,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1303806727
     },
     {
       "id": "techdou/ai-promo-video",
@@ -40,6 +42,7 @@
         {
           "name": "ai-promo-video",
           "path": "",
+          "version": null,
           "warnings": []
         }
       ],
@@ -49,7 +52,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1314273287
     },
     {
       "id": "techdou/boson-ai-skill",
@@ -63,6 +67,7 @@
         {
           "name": "boson-ai-skill",
           "path": "",
+          "version": "1.1.0",
           "warnings": [
             "credentials_may_be_required",
             "runtime_docs_preserved"
@@ -71,6 +76,84 @@
       ],
       "defaultBranch": "main",
       "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1301321386
+    },
+    {
+      "id": "techdou/cf-ops",
+      "url": "https://github.com/techdou/cf-ops",
+      "description": "用 cf 命令操作 Cloudflare 平台（DNS/Workers/WAF/R2 等）时",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "cf-ops",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1403450562
+    },
+    {
+      "id": "techdou/chinese-professional-docx",
+      "repositoryId": 1444142049,
+      "url": "https://github.com/techdou/chinese-professional-docx",
+      "description": "制作、排版与核验中文和中英混排的 Word 文档。",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "chinese-professional-docx",
+          "path": "",
+          "version": "1.7.0",
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": null,
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated"
+    },
+    {
+      "id": "techdou/classroom-annotator",
+      "repositoryId": 1336353065,
+      "url": "https://github.com/techdou/classroom-annotator",
+      "description": "用操作、行为和活动三级结构标注课堂教学视频。",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "classroom-annotator",
+          "path": "",
+          "version": null,
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": null,
       "archived": false,
       "legacy": false,
       "upstream": null,
@@ -89,6 +172,7 @@
         {
           "name": "codex-delegate",
           "path": "",
+          "version": "1.4.3",
           "warnings": [
             "credentials_may_be_required",
             "self_update_metadata"
@@ -101,7 +185,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1363041597
     },
     {
       "id": "techdou/coze-ai-models",
@@ -115,6 +200,7 @@
         {
           "name": "coze-ai-models",
           "path": "",
+          "version": "1.1.0",
           "warnings": [
             "credentials_may_be_required"
           ]
@@ -122,6 +208,34 @@
       ],
       "defaultBranch": "main",
       "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1363041320
+    },
+    {
+      "id": "techdou/developing-coze-apps",
+      "repositoryId": 1336368585,
+      "url": "https://github.com/techdou/developing-coze-apps",
+      "description": "开发和交付扣子编程项目，覆盖架构、功能和部署维护。",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "developing-coze-apps",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": null,
       "archived": false,
       "legacy": false,
       "upstream": null,
@@ -140,6 +254,7 @@
         {
           "name": "dou-ai-course-video",
           "path": "",
+          "version": null,
           "warnings": [
             "platform_specific_scripts",
             "credentials_may_be_required"
@@ -152,7 +267,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1329109098
     },
     {
       "id": "techdou/dou-tone",
@@ -166,6 +282,7 @@
         {
           "name": "dou-tone",
           "path": "",
+          "version": null,
           "warnings": []
         }
       ],
@@ -175,7 +292,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1371415861
     },
     {
       "id": "techdou/douip-illustrations",
@@ -189,6 +307,7 @@
         {
           "name": "douip-illustrations",
           "path": "",
+          "version": "2.1.0",
           "warnings": [
             "credentials_may_be_required"
           ]
@@ -200,7 +319,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1314275087
     },
     {
       "id": "techdou/download-paper-collection",
@@ -214,6 +334,7 @@
         {
           "name": "download-paper-collection",
           "path": "",
+          "version": "4.0.0",
           "warnings": [
             "runtime_dependencies",
             "credentials_may_be_required"
@@ -226,7 +347,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1314275702
     },
     {
       "id": "techdou/edu-image-prompt",
@@ -240,6 +362,7 @@
         {
           "name": "edu-image-prompt",
           "path": "",
+          "version": null,
           "warnings": []
         }
       ],
@@ -249,679 +372,8 @@
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/gemini-delegate",
-      "url": "https://github.com/techdou/gemini-delegate",
-      "description": "委派本地 Gemini CLI（Antigravity 优先）干活，尤其 PDF/多模态评审",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "gemini-delegate",
-          "path": "",
-          "warnings": [
-            "credentials_may_be_required",
-            "self_update_metadata"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/html-asset-toolkit",
-      "url": "https://github.com/techdou/html-asset-toolkit",
-      "description": "HTML/静态构建打包成一个可携带单文件（图片内嵌等）",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "html-asset-toolkit",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/image2-api",
-      "url": "https://github.com/techdou/image2-api",
-      "description": "OpenAI 兼容接口生图/改图，多供应商回退",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "image2-api",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies",
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/interactive-doc-builder",
-      "url": "https://github.com/techdou/interactive-doc-builder",
-      "description": "长文档/讨论转成交互式单文件 HTML 仪表盘",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "interactive-doc-builder",
-          "path": "",
-          "warnings": []
-        }
-      ],
-      "defaultBranch": "main",
-      "license": null,
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/koubo-clean",
-      "url": "https://github.com/techdou/koubo-clean",
-      "description": "口播视频逐字清理：只剪嘴瓢口误，不删内容",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "koubo-clean",
-          "path": "",
-          "warnings": []
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/md-image-uploader",
-      "url": "https://github.com/techdou/md-image-uploader",
-      "description": "Markdown 图片批量上传图床（R2/OSS/COS/七牛）并改写 CDN 链接",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "md-image-uploader",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies",
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/media-transcribe",
-      "url": "https://github.com/techdou/media-transcribe",
-      "description": "本地音视频转录+时间戳（Qwen3-ASR），数据不出机器",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "media-transcribe",
-          "path": "",
-          "warnings": [
-            "backend_platform_requirements"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/mimo-audio-skill",
-      "url": "https://github.com/techdou/mimo-audio-skill",
-      "description": "讲稿转 MiMo 语音播报音频，含 ASR 质检",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "mimo-audio-skill",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/mono-diagram",
-      "url": "https://github.com/techdou/mono-diagram",
-      "description": "论文/报告要黑白学术图：Mermaid/SVG 转高清 PNG",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "mono-diagram",
-          "path": "",
-          "warnings": [
-            "platform_specific_scripts",
-            "runtime_dependencies",
-            "runtime_docs_preserved"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/objstore",
-      "url": "https://github.com/techdou/objstore",
-      "description": "S3 兼容对象存储操作：AWS S3/R2/OSS/COS/MinIO/B2/Wasabi",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "objstore",
-          "path": "",
-          "warnings": []
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/omml-formula-skill",
-      "url": "https://github.com/techdou/omml-formula-skill",
-      "description": "LaTeX 公式转成 Word/PPT 里可编辑的原生公式（OMML）",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "omml-formula-skill",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/paper-reading",
-      "url": "https://github.com/techdou/paper-reading",
-      "description": "精读论文，产出带公式/图表/批注回写的结构化 HTML",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "paper-reading",
-          "path": "",
-          "warnings": [
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "Apache-2.0",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/pet-reskin",
-      "url": "https://github.com/techdou/pet-reskin",
-      "description": "给 canvas-pet 桌宠自动生成整套新角色皮肤（9 张精灵图+配置）",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "pet-reskin",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/poly-tts",
-      "url": "https://github.com/techdou/poly-tts",
-      "description": "macOS Apple Silicon 本地零样本克隆音色 TTS（CosyVoice3）",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "poly-tts",
-          "path": "",
-          "warnings": [
-            "platform_specific_scripts",
-            "credentials_may_be_required",
-            "backend_platform_requirements"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "NOASSERTION",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/ppt-studio",
-      "url": "https://github.com/techdou/ppt-studio",
-      "description": "离线 python-pptx 建 PPT/幻灯片/海报，含 OMML 公式渲染",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "ppt-studio",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies",
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": null,
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/qqmusic-decrypt",
-      "url": "https://github.com/techdou/qqmusic-decrypt",
-      "description": "QQ音乐加密音频解密为 FLAC/OGG/MP3 个人备份",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "qqmusic-decrypt",
-          "path": "",
-          "warnings": []
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/relay-studio-media",
-      "url": "https://github.com/techdou/relay-studio-media",
-      "description": "经 Relay Studio 代理生图/生视频，按能力路由模型",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "relay-studio-media",
-          "path": "",
-          "warnings": [
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/remotion-video",
-      "url": "https://github.com/techdou/remotion-video",
-      "description": "SRT 字幕生成 Remotion 编程视频（MCP Server + 异步队列 + TTS）",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "remotion-video",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies",
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/remove-checkerboard",
-      "url": "https://github.com/techdou/remove-checkerboard",
-      "description": "去掉假透明棋盘格/白底，产出真透明 PNG（BiRefNet/rembg）",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "remove-checkerboard",
-          "path": "",
-          "warnings": [
-            "backend_platform_requirements"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/research-paper-hub",
-      "url": "https://github.com/techdou/research-paper-hub",
-      "description": "科研任务总入口：文献/精读/实验/写作/审稿/rebuttal 路由到 30 个 playbook",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "research-paper-hub",
-          "path": "",
-          "warnings": [
-            "runtime_dependencies"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/research-visual-analytics",
-      "url": "https://github.com/techdou/research-visual-analytics",
-      "description": "设计/审查科研可视分析工作区（编码正确性、联动契约、统计完整性）",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "research-visual-analytics",
-          "path": "",
-          "warnings": []
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/surge-publish",
-      "url": "https://github.com/techdou/surge-publish",
-      "description": "静态项目发布到 surge.sh，非交互、支持回滚",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "surge-publish",
-          "path": "",
-          "warnings": [
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/typora-html-enhancer",
-      "url": "https://github.com/techdou/typora-html-enhancer",
-      "description": "Typora 导出的 HTML 加目录侧栏/多主题/进度条",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "typora-html-enhancer",
-          "path": "",
-          "warnings": []
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/visualization-innovation",
-      "url": "https://github.com/techdou/visualization-innovation",
-      "description": "图表二创、设计新视图、多图联动创新、评估 novelty 边界",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "visualization-innovation",
-          "path": "",
-          "warnings": []
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/whiteboard-video",
-      "url": "https://github.com/techdou/whiteboard-video",
-      "description": "生成白板手绘讲解视频，三种模式",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "whiteboard-video",
-          "path": "",
-          "warnings": [
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/wsl-operations",
-      "url": "https://github.com/techdou/wsl-operations",
-      "description": "从 Windows 操作 WSL：安装、配置、修复、CUDA/ML 实验、健康检查时",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "wsl-operations",
-          "path": "",
-          "warnings": [
-            "platform_specific_scripts",
-            "credentials_may_be_required",
-            "backend_platform_requirements"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
-    },
-    {
-      "id": "techdou/cf-ops",
-      "url": "https://github.com/techdou/cf-ops",
-      "description": "用 cf 命令操作 Cloudflare 平台（DNS/Workers/WAF/R2 等）时",
-      "category": "skill",
-      "tags": [
-        "agent-skill"
-      ],
-      "skills": [
-        {
-          "name": "cf-ops",
-          "path": "",
-          "warnings": [
-            "credentials_may_be_required"
-          ]
-        }
-      ],
-      "defaultBranch": "main",
-      "license": "MIT",
-      "archived": false,
-      "legacy": false,
-      "upstream": null,
-      "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "repositoryId": 1286888154
     },
     {
       "id": "techdou/feishu-bitable",
@@ -935,6 +387,7 @@
         {
           "name": "feishu-bitable",
           "path": "",
+          "version": null,
           "warnings": [
             "credentials_may_be_required"
           ]
@@ -942,6 +395,743 @@
       ],
       "defaultBranch": "main",
       "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1403450712
+    },
+    {
+      "id": "techdou/gemini-delegate",
+      "url": "https://github.com/techdou/gemini-delegate",
+      "description": "委派本地 Gemini CLI（Antigravity 优先）干活，尤其 PDF/多模态评审",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "gemini-delegate",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "credentials_may_be_required",
+            "self_update_metadata"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1363041732
+    },
+    {
+      "id": "techdou/html-asset-toolkit",
+      "url": "https://github.com/techdou/html-asset-toolkit",
+      "description": "HTML/静态构建打包成一个可携带单文件（图片内嵌等）",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "html-asset-toolkit",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "runtime_dependencies"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1265331407
+    },
+    {
+      "id": "techdou/image2-api",
+      "url": "https://github.com/techdou/image2-api",
+      "description": "OpenAI 兼容接口生图/改图，多供应商回退",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "image2-api",
+          "path": "",
+          "version": "1.6.0",
+          "warnings": [
+            "runtime_dependencies",
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1298842382
+    },
+    {
+      "id": "techdou/interactive-doc-builder",
+      "url": "https://github.com/techdou/interactive-doc-builder",
+      "description": "长文档/讨论转成交互式单文件 HTML 仪表盘",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "interactive-doc-builder",
+          "path": "",
+          "version": null,
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": null,
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1314274813
+    },
+    {
+      "id": "techdou/koubo-clean",
+      "url": "https://github.com/techdou/koubo-clean",
+      "description": "口播视频逐字清理：只剪嘴瓢口误，不删内容",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "koubo-clean",
+          "path": "",
+          "version": null,
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1329109175
+    },
+    {
+      "id": "techdou/md-image-uploader",
+      "url": "https://github.com/techdou/md-image-uploader",
+      "description": "Markdown 图片批量上传图床（R2/OSS/COS/七牛）并改写 CDN 链接",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "md-image-uploader",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "runtime_dependencies",
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1294025083
+    },
+    {
+      "id": "techdou/media-transcribe",
+      "url": "https://github.com/techdou/media-transcribe",
+      "description": "本地音视频转录+时间戳（Qwen3-ASR），数据不出机器",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "media-transcribe",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "backend_platform_requirements"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1329109251
+    },
+    {
+      "id": "techdou/mimo-audio-skill",
+      "url": "https://github.com/techdou/mimo-audio-skill",
+      "description": "讲稿转 MiMo 语音播报音频，含 ASR 质检",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "mimo-audio-skill",
+          "path": "",
+          "version": "2.4.2",
+          "warnings": [
+            "runtime_dependencies"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1286887980
+    },
+    {
+      "id": "techdou/mono-diagram",
+      "url": "https://github.com/techdou/mono-diagram",
+      "description": "论文/报告要黑白学术图：Mermaid/SVG 转高清 PNG",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "mono-diagram",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "platform_specific_scripts",
+            "runtime_dependencies",
+            "runtime_docs_preserved"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1286888065
+    },
+    {
+      "id": "techdou/objstore",
+      "url": "https://github.com/techdou/objstore",
+      "description": "S3 兼容对象存储操作：AWS S3/R2/OSS/COS/MinIO/B2/Wasabi",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "objstore",
+          "path": "",
+          "version": "1.0.0",
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1304602275
+    },
+    {
+      "id": "techdou/omml-formula-skill",
+      "url": "https://github.com/techdou/omml-formula-skill",
+      "description": "LaTeX 公式转成 Word/PPT 里可编辑的原生公式（OMML）",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "omml-formula-skill",
+          "path": "",
+          "version": "3.0.0",
+          "warnings": [
+            "runtime_dependencies"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1290163503
+    },
+    {
+      "id": "techdou/paper-reading",
+      "url": "https://github.com/techdou/paper-reading",
+      "description": "精读论文，产出带公式/图表/批注回写的结构化 HTML",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "paper-reading",
+          "path": "",
+          "version": "1.1.0",
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "Apache-2.0",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1314272904
+    },
+    {
+      "id": "techdou/pet-reskin",
+      "url": "https://github.com/techdou/pet-reskin",
+      "description": "给 canvas-pet 桌宠自动生成整套新角色皮肤（9 张精灵图+配置）",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "pet-reskin",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "runtime_dependencies"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1270871180
+    },
+    {
+      "id": "techdou/poly-tts",
+      "url": "https://github.com/techdou/poly-tts",
+      "description": "macOS Apple Silicon 本地零样本克隆音色 TTS（CosyVoice3）",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "poly-tts",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "platform_specific_scripts",
+            "credentials_may_be_required",
+            "backend_platform_requirements"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "NOASSERTION",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1344240164
+    },
+    {
+      "id": "techdou/ppt-studio",
+      "url": "https://github.com/techdou/ppt-studio",
+      "description": "离线 python-pptx 建 PPT/幻灯片/海报，含 OMML 公式渲染",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "ppt-studio",
+          "path": "",
+          "version": "3.2.0",
+          "warnings": [
+            "runtime_dependencies",
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": null,
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1377223201
+    },
+    {
+      "id": "techdou/qqmusic-decrypt",
+      "url": "https://github.com/techdou/qqmusic-decrypt",
+      "description": "QQ音乐加密音频解密为 FLAC/OGG/MP3 个人备份",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "qqmusic-decrypt",
+          "path": "",
+          "version": "1.1.0",
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1363041475
+    },
+    {
+      "id": "techdou/relay-studio-media",
+      "url": "https://github.com/techdou/relay-studio-media",
+      "description": "经 Relay Studio 代理生图/生视频，按能力路由模型",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "relay-studio-media",
+          "path": "",
+          "version": "1.1.1",
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1336372200
+    },
+    {
+      "id": "techdou/remotion-video",
+      "url": "https://github.com/techdou/remotion-video",
+      "description": "SRT 字幕生成 Remotion 编程视频（MCP Server + 异步队列 + TTS）",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "remotion-video",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "runtime_dependencies",
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1299548053
+    },
+    {
+      "id": "techdou/remove-checkerboard",
+      "url": "https://github.com/techdou/remove-checkerboard",
+      "description": "去掉假透明棋盘格/白底，产出真透明 PNG（BiRefNet/rembg）",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "remove-checkerboard",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "backend_platform_requirements"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1314274969
+    },
+    {
+      "id": "techdou/research-paper-hub",
+      "url": "https://github.com/techdou/research-paper-hub",
+      "description": "科研任务总入口：文献/精读/实验/写作/审稿/rebuttal 路由到 30 个 playbook",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "research-paper-hub",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "runtime_dependencies"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1375690899
+    },
+    {
+      "id": "techdou/research-visual-analytics",
+      "url": "https://github.com/techdou/research-visual-analytics",
+      "description": "设计/审查科研可视分析工作区（编码正确性、联动契约、统计完整性）",
+      "category": "skill",
+      "tags": [
+        "agent-skill",
+        "agent-skills",
+        "claude-skills",
+        "research",
+        "visual-analytics",
+        "visualization"
+      ],
+      "skills": [
+        {
+          "name": "research-visual-analytics",
+          "path": "",
+          "version": null,
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1393366418
+    },
+    {
+      "id": "techdou/surge-publish",
+      "url": "https://github.com/techdou/surge-publish",
+      "description": "静态项目发布到 surge.sh，非交互、支持回滚",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "surge-publish",
+          "path": "",
+          "version": "1.1.0",
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1304250265
+    },
+    {
+      "id": "techdou/typora-html-enhancer",
+      "url": "https://github.com/techdou/typora-html-enhancer",
+      "description": "Typora 导出的 HTML 加目录侧栏/多主题/进度条",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "typora-html-enhancer",
+          "path": "",
+          "version": null,
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1286888102
+    },
+    {
+      "id": "techdou/visualization-innovation",
+      "url": "https://github.com/techdou/visualization-innovation",
+      "description": "图表二创、设计新视图、多图联动创新、评估 novelty 边界",
+      "category": "skill",
+      "tags": [
+        "agent-skill",
+        "agent-skills",
+        "claude-skills",
+        "research",
+        "scientific-visualization",
+        "visualization"
+      ],
+      "skills": [
+        {
+          "name": "visualization-innovation",
+          "path": "",
+          "version": null,
+          "warnings": []
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1393365522
+    },
+    {
+      "id": "techdou/whiteboard-video",
+      "url": "https://github.com/techdou/whiteboard-video",
+      "description": "生成白板手绘讲解视频，三种模式",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "whiteboard-video",
+          "path": "",
+          "version": null,
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1314273706
+    },
+    {
+      "id": "techdou/wsl-operations",
+      "url": "https://github.com/techdou/wsl-operations",
+      "description": "从 Windows 操作 WSL：安装、配置、修复、CUDA/ML 实验、健康检查时",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "wsl-operations",
+          "path": "",
+          "version": "1.0.0",
+          "warnings": [
+            "platform_specific_scripts",
+            "credentials_may_be_required",
+            "backend_platform_requirements"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": "MIT",
+      "archived": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "curated",
+      "repositoryId": 1403450329
+    },
+    {
+      "id": "techdou/zcode-delegate",
+      "repositoryId": 1434706663,
+      "url": "https://github.com/techdou/zcode-delegate",
+      "description": "通过本机 ZCode 委派边界清楚的开发和审查任务。",
+      "category": "skill",
+      "tags": [
+        "agent-skill"
+      ],
+      "skills": [
+        {
+          "name": "zcode-delegate",
+          "path": "",
+          "version": "0.3.0",
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": null,
       "archived": false,
       "legacy": false,
       "upstream": null,

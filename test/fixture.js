@@ -1,7 +1,9 @@
 import { gzipSync } from 'node:zlib';
+import { ORGANIZATION_OWNER } from '../src/repositories.js';
 
 export const COMMIT_A = 'a'.repeat(40);
 export const COMMIT_B = 'b'.repeat(40);
+export const ORGANIZATION = { login: ORGANIZATION_OWNER, id: 42 };
 export const skillText = (name = 'demo-skill', version = '1.0.0') => Buffer.from(`---\nname: ${name}\ndescription: "A test skill"\nmetadata:\n  version: "${version}"\n---\n\n# Demo\n`);
 
 export function tar(entries) {
@@ -34,6 +36,6 @@ export function prepared(name = 'demo-skill', commit = COMMIT_A, version = '1.0.
 
 export class FakeClient {
   constructor() { this.commit = COMMIT_A; this.version = '1.0.0'; this.downloads = 0; }
-  async resolve(repo, ref = 'main') { return { repo, ref, commit: this.commit }; }
+  async resolve(repo, ref = 'main') { return { repo, repositoryId: 17, ref, commit: this.commit }; }
   async archive() { this.downloads++; return archive('demo-skill', this.version); }
 }

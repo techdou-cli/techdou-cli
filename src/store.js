@@ -5,7 +5,7 @@ import { mkdir, lstat, readFile, readdir, open, rename, rm, writeFile } from 'no
 import { CliError } from './errors.js';
 import { safeRelative } from './archive.js';
 import { SKILL_NAME } from './skill.js';
-import { REPOSITORY } from './github.js';
+import { REPOSITORY, isRepositoryId, isTrustedRepository, sameRepository } from './repositories.js';
 
 const STATE = '.techdou-state.json';
 const LOCK = '.techdou.lock';
@@ -39,6 +39,7 @@ function validateState(state) {
   if (!state || state.schema !== 1 || !state.installations || typeof state.installations !== 'object' || Array.isArray(state.installations)) throw new Error();
   for (const [name, item] of Object.entries(state.installations)) {
     if (!SKILL_NAME.test(name) || name.length > 64 || item.name !== name || !REPOSITORY.test(item.repo) || typeof item.ref !== 'string' || !item.ref || !/^[a-f0-9]{40}$/.test(item.commit) || typeof item.subdirectory !== 'string' || !item.files || typeof item.files !== 'object' || Array.isArray(item.files)) throw new Error();
+    if (item.repositoryId !== undefined && !isRepositoryId(item.repositoryId)) throw new Error();
     if (item.subdirectory) safeRelative(item.subdirectory);
     if (!Object.hasOwn(item.files, 'SKILL.md') || Object.keys(item.files).length > 15_000) throw new Error();
     for (const [file, hash] of Object.entries(item.files)) { safeRelative(file); if (!/^[a-f0-9]{64}$/.test(hash)) throw new Error(); }
@@ -124,7 +125,7 @@ async function assertClean(root, item) {
   if (status.integrity !== 'clean') throw new CliError('local_changes', '本地技能缺失、已修改或含新增文件；请先备份和处理，再更新或卸载。', { name: item.name, integrity: status.integrity, changes: status.changes });
 }
 
-export async function installBatch(root, preparations, { update = false, persist = saveState } = {}) {
+export async function installBatch(root, preparations, { update = false, persist = saveState, organizationId } = {}) {
   return withLock(root, async () => {
     const state = await readState(root);
     const names = preparations.map((p) => p.skill.name);
@@ -133,18 +134,31 @@ export async function installBatch(root, preparations, { update = false, persist
     for (const prepared of preparations) {
       const name = prepared.skill.name;
       if (!SKILL_NAME.test(name || '') || name.length > 64 || !REPOSITORY.test(prepared.source.repo || '') || !/^[a-f0-9]{40}$/.test(prepared.source.commit || '') || typeof prepared.source.ref !== 'string' || !prepared.source.ref || !prepared.files.has('SKILL.md')) throw new CliError('invalid_preparation', '待安装技能的名称、来源或文件清单无效。');
+      if (prepared.source.repositoryId !== undefined && !isRepositoryId(prepared.source.repositoryId)) throw new CliError('invalid_preparation', '待安装技能的 GitHub 仓库标识无效。');
       if (prepared.skill.subdirectory) safeRelative(prepared.skill.subdirectory);
       const previous = Object.hasOwn(state.installations, name) ? state.installations[name] : null;
+      const expected = prepared.expectedInstallation;
+      if (update && expected && (
+        !previous || previous.commit !== expected.commit || previous.ref !== expected.ref ||
+        previous.subdirectory !== expected.subdirectory || previous.installedAt !== expected.installedAt ||
+        previous.repo.toLowerCase() !== expected.repo.toLowerCase() || previous.repositoryId !== expected.repositoryId
+      )) {
+        throw new CliError('installation_changed', '准备更新期间安装记录已变化，请重新检查。', { name });
+      }
       const destination = path.join(root, name);
       if (previous) {
         await assertClean(root, previous);
+        const sameSource = sameRepository(previous.repo, previous.repositoryId, prepared.source, organizationId) && previous.subdirectory === prepared.skill.subdirectory;
         if (!update) {
-          if (previous.repo.toLowerCase() === prepared.source.repo.toLowerCase() && previous.subdirectory === prepared.skill.subdirectory && previous.commit === prepared.source.commit) continue;
+          if (sameSource && previous.commit === prepared.source.commit) continue;
           throw new CliError('already_installed', '此技能已受管理，请使用 update 更新；同名不同来源不会被替换。', { name });
         }
-        if (previous.repo.toLowerCase() !== prepared.source.repo.toLowerCase() || previous.subdirectory !== prepared.skill.subdirectory) throw new CliError('source_mismatch', '更新不能改变技能来源。');
+        if (!sameSource) throw new CliError('source_mismatch', '更新不能改变技能来源。');
         if (previous.commit === prepared.source.commit && previous.ref === prepared.source.ref) continue;
-      } else if (await exists(destination)) throw new CliError('unmanaged_directory', '目标已有非 TechDou 管理的同名目录，已保留。请改用其他 --to 目录。', { path: destination });
+      } else {
+        if (!isTrustedRepository(prepared.source.repo, prepared.source.ownerId, organizationId)) throw new CliError('outside_scope', '仓库来源不在 TechDou 已验证的账号范围。');
+        if (await exists(destination)) throw new CliError('unmanaged_directory', '目标已有非 TechDou 管理的同名目录，已保留。请改用其他 --to 目录。', { path: destination });
+      }
       actions.push({ prepared, previous, destination, stage: path.join(root, `.techdou-stage-${randomUUID()}`), backup: path.join(root, `.techdou-backup-${randomUUID()}`), movedOld: false, movedNew: false });
     }
     try {
@@ -158,7 +172,8 @@ export async function installBatch(root, preparations, { update = false, persist
           await writeFile(file, content, { flag: 'wx', mode: /\.(?:sh|mjs)$/.test(relative) ? 0o755 : 0o644 });
           hashes[relative] = sha(content);
         }
-        action.record = { name: action.prepared.skill.name, version: action.prepared.skill.version, repo: action.prepared.source.repo, ref: action.prepared.source.ref, commit: action.prepared.source.commit, subdirectory: action.prepared.skill.subdirectory, installedAt: new Date().toISOString(), files: hashes };
+        const { source, skill } = action.prepared;
+        action.record = { name: skill.name, version: skill.version, repo: source.repo, ...(source.repositoryId !== undefined ? { repositoryId: source.repositoryId } : {}), ref: source.ref, commit: source.commit, subdirectory: skill.subdirectory, installedAt: new Date().toISOString(), files: hashes };
       }
       for (const action of actions) {
         if (action.previous) {

@@ -5,12 +5,14 @@ import { GitHubClient } from './github.js';
 import { loadCatalog, filterProjects, resolveProject, refreshCatalog } from './catalog.js';
 import { targetRoot, removeSkill, assertNoLinks } from './store.js';
 import { install, status, update } from './manager.js';
+import { PERSONAL_OWNER, ORGANIZATION_OWNER, ORGANIZATION_ID, isRepositoryId } from './repositories.js';
 
 const warningLabels = { platform_specific_scripts: '含平台专用脚本', runtime_dependencies: '需另配运行依赖', credentials_may_be_required: '可能需要 API 密钥或登录', backend_platform_requirements: '部分后端有硬件或系统要求', self_update_metadata: '上游带自己的更新元数据', runtime_docs_preserved: '保留技能引用的 docs 运行资料', archive_limit: '仓库超出安装归档条目上限，请查看源码结构' };
+const sourceOwners = isRepositoryId(ORGANIZATION_ID) ? `${PERSONAL_OWNER} 或 ${ORGANIZATION_OWNER}` : PERSONAL_OWNER;
 const help = `TechDou — techdou 开源 Agent Skill 管理与维护（Node.js 22+）
 techdou list [关键词]                             列出技能
 techdou search <关键词>                           搜索技能
-techdou info <技能名|techdou/仓库名>                 查看来源、技能路径和依赖提示
+techdou info <技能名|owner/仓库名>                   查看来源、技能路径和依赖提示
 techdou install <来源> [--skill 名称|--all]          安装技能
 techdou status [技能名]                            查看受管安装与本地修改
 techdou update [技能名] [--check] [--ref 版本]        检查或更新技能
@@ -20,9 +22,9 @@ techdou doctor                                    检查本机环境和目标目
 techdou help / --version                           帮助与版本
 通用选项：--json 输出 JSON；--to agents|claude|codex|cursor|workbuddy|opencode|目录
 默认安装到用户 .agents/skills；Codex 尊重 CODEX_HOME。
-install 支持 --ref 分支|标签|提交、--path 仓库子目录，来源可为 techdou 的 GitHub URL。
+install 支持 --ref 分支|标签|提交、--path 仓库子目录，来源可为 ${sourceOwners} 的 GitHub URL。
 多技能仓库需 --skill 或 --all；skills <命令> 是对应顶层命令的别名。
-首版清单为指定的 38 个仓库。新增仓库须属于 techdou、非 fork、带 agent-skill topic，
+自动发现的仓库须属于上述账号、公开可见、非 fork、带 agent-skill topic，
 且通过 SKILL.md 验证后才进入技能列表。刷新由用户手动执行。
 已有非本工具管理的技能不会被覆盖；不执行技能脚本或安装依赖。
 GitHub 限流时可显式设置 GH_TOKEN/GITHUB_TOKEN，令牌不会写入管理记录。
@@ -97,6 +99,11 @@ function projectSummary(p) {
   return { id: p.id, description: p.description, url: p.url, category: p.category, skills: p.skills, archived: p.archived, legacy: p.legacy || false, license: p.license, audit: p.audit, ...(p.discovery ? { discovery: p.discovery } : {}) };
 }
 
+function updateCheck(item) {
+  if (!item.sourceVerified) return `${item.name}：旧安装来源未验证 [${item.integrity}]\n  当前解析到 ${item.resolvedRepo}（GitHub ID ${item.resolvedRepositoryId}）`;
+  return `${item.name}：${item.updateAvailable ? '可更新' : '当前提交已是最新'} [${item.integrity}]`;
+}
+
 function human(command, result) {
   if (command === 'help') return result.usage;
   if (command === 'version') return `techdou ${result.version}`;
@@ -109,7 +116,7 @@ function human(command, result) {
   if (command === 'remove') return `已卸载 ${result.removed}：${result.root}\n${result.warnings.join('\n')}`.trim();
   if (command === 'doctor') return result.checks.map((c) => `${c.ok ? 'OK' : '注意'} ${c.name}：${c.detail}`).join('\n');
   if (command === 'status') return `技能目录：${result.root}\n` + (result.installations.map((i) => `${i.name} ${i.version || i.commit.slice(0, 12)} [${i.integrity}]\n  ${i.repo}@${i.ref} ${i.commit.slice(0, 12)}\n  ${i.path}${i.changes.length ? '\n  改动：' + i.changes.join(', ') : ''}`).join('\n') || '没有本工具管理的安装；其他技能保持原样。');
-  if (command === 'update') return [`技能目录：${result.root}`, result.checkedOnly ? result.checks.map((i) => `${i.name}：${i.updateAvailable ? '可更新' : '当前提交已是最新'} [${i.integrity}]`).join('\n') : [...result.installations.map((i) => `已更新 ${i.name}：${i.commit.slice(0, 12)}`), ...result.unchanged.map((n) => `${n}：无需更新`)].join('\n'), ...result.warnings, result.checks.length ? '' : '没有本工具管理的安装。'].filter(Boolean).join('\n');
+  if (command === 'update') return [`技能目录：${result.root}`, result.checkedOnly ? result.checks.map(updateCheck).join('\n') : [...result.installations.map((i) => `已更新 ${i.name}：${i.commit.slice(0, 12)}`), ...result.unchanged.map((n) => `${n}：无需更新`)].join('\n'), ...result.warnings, result.checks.length ? '' : '没有本工具管理的安装。'].filter(Boolean).join('\n');
   if (command === 'install') return [`技能目录：${result.root}`, ...result.installations.map((i) => `已安装 ${i.name} ${i.version || i.commit.slice(0, 12)} (${Object.keys(i.files).length} 个文件)`), ...result.unchanged.map((n) => `${n}：已安装相同提交`), ...result.warnings, result.next].join('\n');
   return JSON.stringify(result, null, 2);
 }
@@ -133,10 +140,11 @@ export async function run(argv, runtime = {}) {
       if (options.command === 'update') result = await update(getClient(), root, { name: options.name, check: options.check, ref: options.ref });
       else if (options.command === 'catalog refresh') result = await refreshCatalog(getClient(), runtime.configDirectory);
       else {
-        const catalog = await loadCatalog(runtime.configDirectory);
+        const organizationId = runtime.client?.organizationId;
+        const catalog = await loadCatalog(runtime.configDirectory, undefined, organizationId);
         if (['list', 'search'].includes(options.command)) result = { generatedAt: catalog.generatedAt, projects: filterProjects(catalog, { query: options.name }).map(projectSummary) };
         else {
-          const project = resolveProject(catalog, options.name);
+          const project = resolveProject(catalog, options.name, organizationId);
           if (options.command === 'install') result = await install(getClient(), root, project, options);
           else result = { project: projectSummary(project) };
         }

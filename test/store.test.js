@@ -5,7 +5,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { installBatch, readState, removeSkill, targetRoot, withLock } from '../src/store.js';
 import { status, update, install } from '../src/manager.js';
-import { prepared, COMMIT_A, COMMIT_B, FakeClient } from './fixture.js';
+import { archive, prepared, COMMIT_A, COMMIT_B, ORGANIZATION, FakeClient } from './fixture.js';
+import { GitHubClient } from '../src/github.js';
+import { ORGANIZATION_OWNER } from '../src/repositories.js';
 
 async function temp(t) {
   // macOS exposes /var as a system link; fixtures must use its real temp path.
@@ -89,10 +91,89 @@ test('shared default and Codex override are resolved without writes', () => {
 
 test('changing a tracked branch at the same commit updates the saved ref', async (t) => {
   const root = await temp(t);
-  await installBatch(root, [prepared()]);
+  await install(new FakeClient(), root, { repo: 'techdou/demo' });
   await update(new FakeClient(), root, { ref: 'release' });
   assert.equal((await readState(root)).installations['demo-skill'].ref, 'release');
   assert.equal((await status(root)).installations[0].integrity, 'clean');
+});
+
+test('legacy installations keep an equal-commit record and migrate during the next proven update', async (t) => {
+  const root = await temp(t);
+  const original = 'techdou/zcode-delegate';
+  const canonical = `${ORGANIZATION_OWNER}/zcode-delegate`;
+  const repositoryId = 1434706663;
+  const installation = prepared();
+  installation.source.repo = original;
+  await installBatch(root, [installation]);
+  const stateFile = path.join(root, '.techdou-state.json');
+  const skillFile = path.join(root, 'demo-skill', 'SKILL.md');
+  const stateBefore = await readFile(stateFile, 'utf8');
+  const skillBefore = await readFile(skillFile, 'utf8');
+  let commit = COMMIT_A, id = repositoryId;
+  const urls = [];
+  const api = 'https://api.github.com';
+  const client = new GitHubClient({ token: '', organizationId: ORGANIZATION.id, fetchImpl: async (url) => {
+    urls.push(url);
+    switch (url) {
+      case `${api}/repositories/${repositoryId}`: return Response.json({ full_name: canonical, id, owner: ORGANIZATION, private: false });
+      case `${api}/repos/${canonical}/commits/main`: return Response.json({ sha: commit });
+      case `https://codeload.github.com/${canonical}/tar.gz/${COMMIT_B}`: return new Response(archive('demo-skill', '2.0.0'));
+      default: assert.fail(`unexpected request: ${url}`);
+    }
+  } });
+  assert.deepEqual((await update(client, root)).unchanged, ['demo-skill']);
+  assert.equal(await readFile(stateFile, 'utf8'), stateBefore);
+  assert.equal(await readFile(skillFile, 'utf8'), skillBefore);
+  commit = COMMIT_B;
+  const check = await update(client, root, { name: original, check: true });
+  assert.equal(check.checks[0].updateAvailable, true);
+  assert.ok(!urls.some((url) => url.includes('codeload')));
+  await update(client, root, { name: original });
+  const saved = (await readState(root)).installations['demo-skill'];
+  assert.equal(saved.repo, canonical);
+  assert.equal(saved.repositoryId, repositoryId);
+  assert.equal(saved.version, '2.0.0');
+  assert.equal((await status(root)).installations[0].integrity, 'clean');
+  assert.equal((await status(root, original)).installations[0].repo, canonical);
+
+  const stateAfter = await readFile(stateFile, 'utf8');
+  urls.length = 0;
+  id = 18;
+  await assert.rejects(update(client, root), { code: 'source_mismatch' });
+  assert.deepEqual(urls, [`${api}/repositories/${repositoryId}`]);
+  assert.equal(await readFile(stateFile, 'utf8'), stateAfter);
+});
+
+test('update rejects a concurrent change or uninstall before replacing any files', async (t) => {
+  await t.test('concurrent update', async (t) => {
+    const root = await temp(t);
+    const client = new FakeClient();
+    await install(client, root, { repo: 'techdou/demo' });
+    client.commit = COMMIT_B;
+    client.archive = async () => {
+      const other = new FakeClient();
+      await update(other, root, { ref: 'release' });
+      return archive('demo-skill', '2.0.0');
+    };
+    await assert.rejects(update(client, root), { code: 'installation_changed' });
+    const saved = (await readState(root)).installations['demo-skill'];
+    assert.equal(saved.commit, COMMIT_A);
+    assert.equal(saved.ref, 'release');
+    assert.equal((await status(root)).installations[0].integrity, 'clean');
+  });
+  await t.test('concurrent uninstall', async (t) => {
+    const root = await temp(t);
+    const client = new FakeClient();
+    await install(client, root, { repo: 'techdou/demo' });
+    client.commit = COMMIT_B;
+    client.archive = async () => {
+      await removeSkill(root, 'demo-skill');
+      return archive('demo-skill', '2.0.0');
+    };
+    await assert.rejects(update(client, root), { code: 'installation_changed' });
+    assert.deepEqual((await status(root)).installations, []);
+    assert.deepEqual(await readdir(root), ['.techdou-state.json']);
+  });
 });
 
 test('failed first installation leaves no skills or state behind', async (t) => {
