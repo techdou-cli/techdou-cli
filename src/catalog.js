@@ -21,6 +21,13 @@ export async function bundledCatalog() {
 const SCOPE = 'techdou-open-source-skills-v1';
 const curatedId = (p) => p.repositoryId ?? legacyRepositoryId(p.id);
 const isTaggedSkill = (fork, tags) => fork === false && Array.isArray(tags) && tags.includes('agent-skill');
+const isOrganizationProject = (repo) => repositoryOwner(repo) === ORGANIZATION_OWNER;
+
+function isRegisteredDiscovery(project) {
+  if (isOrganizationProject(project.id)) return project.fork === false &&
+    project.registration === 'organization' && project.skills.length === 1 && project.skills[0].path === '';
+  return project.registration === 'topic' && isTaggedSkill(project.fork, project.tags);
+}
 
 function curatedIndex(bundle, organizationId) {
   const byName = new Map(bundle.projects.filter((p) => isAllowedRepository(p.id, organizationId)).map((p) => [p.id.toLowerCase(), p]));
@@ -63,7 +70,7 @@ function scopedCatalog(data, bundle, organizationId) {
       const previous = projects.get(key);
       if (previous && repositoryOwner(previous.id) === ORGANIZATION_OWNER) continue;
       projects.set(key, curatedProject({ ...p, repositoryId: p.repositoryId ?? legacyId }, curated.byName.get(key)));
-    } else if (!curated.byName.has(id) && !curated.byId.has(p.repositoryId ?? legacyId) && data.scope === SCOPE && p.registration === 'topic' && isTaggedSkill(p.fork, p.tags)) {
+    } else if (!curated.byName.has(id) && !curated.byId.has(p.repositoryId ?? legacyId) && data.scope === SCOPE && isRegisteredDiscovery(p)) {
       const topicKey = p.repositoryId ?? id;
       const previous = topics.get(topicKey);
       if (!previous || repositoryOwner(previous.id) !== ORGANIZATION_OWNER) topics.set(topicKey, p);
@@ -153,15 +160,18 @@ export async function refreshCatalog(client, directory = configRoot(), bundle) {
   for (const item of repositories.values()) {
     const id = item.full_name.toLowerCase();
     const key = curatedKey(curated, item.full_name, item.id, item.fork);
-    if (!key && (curated.byName.has(id) || !isTaggedSkill(item.fork, item.topics))) continue;
+    const organization = isOrganizationProject(item.full_name);
+    const originalId = organization ? legacyRepositoryId(`${PERSONAL_OWNER}/${id.split('/')[1]}`) : undefined;
+    if (!key && (curated.byName.has(id) || (originalId !== undefined && originalId !== item.id) ||
+      (!organization && !isTaggedSkill(item.fork, item.topics)))) continue;
     if (projects.has(key ?? id)) continue;
     const cached = current.get(id);
     const previous = key ? currentCurated.get(key) : currentById.get(item.id) ?? (cached?.repositoryId === undefined ? cached : undefined);
-    let project = { ...previous, id: item.full_name, repositoryId: isRepositoryId(item.id) ? item.id : undefined, ownerId: repositoryOwner(item.full_name) === ORGANIZATION_OWNER ? item.owner.id : undefined, url: item.html_url || `https://github.com/${item.full_name}`, description: item.description || previous?.description || '', category: 'skill', tags: item.topics || [], fork: item.fork, registration: 'topic', skills: previous?.skills || [], defaultBranch: item.default_branch, archived: item.archived, license: item.license?.spdx_id || null, pushedAt: item.pushed_at, audit: previous?.audit || 'not_audited' };
+    let project = { ...previous, id: item.full_name, repositoryId: isRepositoryId(item.id) ? item.id : undefined, ownerId: organization ? item.owner.id : undefined, url: item.html_url || `https://github.com/${item.full_name}`, description: item.description || previous?.description || '', category: 'skill', tags: item.topics || [], fork: item.fork, registration: organization ? 'organization' : 'topic', skills: previous?.skills || [], defaultBranch: item.default_branch, archived: item.archived, license: item.license?.spdx_id || null, pushedAt: item.pushed_at, audit: previous?.audit || 'not_audited' };
     if (key) project = curatedProject(project, curated.byName.get(key));
     projects.set(key ?? id, project);
     const discovered = previous?.discovery;
-    if (previous?.id.toLowerCase() === id && discovered?.status === 'complete' && typeof item.pushed_at === 'string' && !Number.isNaN(Date.parse(item.pushed_at)) && discovered.pushedAt === item.pushed_at && discovered.branch === item.default_branch) {
+    if (previous?.id.toLowerCase() === id && discovered?.status === 'complete' && (!organization || discovered.rootOnly === true) && typeof item.pushed_at === 'string' && !Number.isNaN(Date.parse(item.pushed_at)) && discovered.pushedAt === item.pushed_at && discovered.branch === item.default_branch) {
       reused++;
       warnings.push(...(discovered.warnings || []));
     } else jobs.push({ item, project });
@@ -180,13 +190,14 @@ export async function refreshCatalog(client, directory = configRoot(), bundle) {
   for (const { item, project } of jobs) {
     if (limited) { pending++; project.audit = 'scan_pending'; project.discovery = { ...project.discovery, status: 'pending' }; continue; }
     try {
-      const result = await scanRepository(client, item);
+      const rootOnly = isOrganizationProject(item.full_name);
+      const result = await scanRepository(client, item, { rootOnly });
       scanned++;
       project.skills = result.skills;
       project.audit = result.audit;
       if (result.skills.length && ['project', 'index'].includes(project.category)) project.category = 'skill';
       else if (!result.skills.length && project.category === 'skill') project.category = 'project';
-      project.discovery = { status: 'complete', pushedAt: item.pushed_at || null, branch: item.default_branch, treeSha: result.treeSha, checkedAt: new Date().toISOString(), warnings: result.warnings };
+      project.discovery = { status: 'complete', rootOnly, pushedAt: item.pushed_at || null, branch: item.default_branch, treeSha: result.treeSha, checkedAt: new Date().toISOString(), warnings: result.warnings };
       warnings.push(...result.warnings);
     } catch (error) {
       if (!(error instanceof CliError)) throw error;
@@ -197,7 +208,7 @@ export async function refreshCatalog(client, directory = configRoot(), bundle) {
       warnings.push({ repo: item.full_name, error: error.code, message: error.message, ...(limited ? { resetAt: error.details.resetAt } : {}) });
     }
   }
-  const data = { schema: 1, scope: SCOPE, generatedAt: new Date().toISOString(), source: `User curated repositories + ${owners.join('/')} public non-fork agent-skill topic discovery`, projects: [...projects.values()].sort((a, b) => a.id.localeCompare(b.id)) };
+  const data = { schema: 1, scope: SCOPE, generatedAt: new Date().toISOString(), source: 'TechDou public standalone organization skills and legacy curated entries', projects: [...projects.values()].sort((a, b) => a.id.localeCompare(b.id)) };
   validate(data);
   const serialized = JSON.stringify(data, null, 2) + '\n';
   if (Buffer.byteLength(serialized) > 8 * 1024 * 1024) throw new CliError('catalog_limit', '目录缓存超过 8 MiB 上限，已保留原缓存。');

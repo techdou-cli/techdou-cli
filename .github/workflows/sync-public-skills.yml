@@ -1,0 +1,36 @@
+name: Sync public skills catalog
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-public-skills-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'techdou-cli/techdou-cli' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - run: node scripts/sync-public-skills.js cli .
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish the catalog when it changes
+        run: |
+          git add -- catalog/projects.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '同步组织公开技能目录'
+          git push origin HEAD:refs/heads/main

@@ -82,11 +82,14 @@ test('catalog refresh discovers a new skill that list, info and install can use 
   const pushed = '2026-10-05T00:00:00Z';
   const cache = path.join(root, 'catalog');
   await mkdir(cache);
-  await writeFile(path.join(cache, 'catalog.json'), JSON.stringify({ ...bundle, projects: bundle.projects.map((p) => ({ ...p, ownerId: p.id.startsWith(`${ORGANIZATION_OWNER}/`) ? ORGANIZATION.id : undefined, discovery: { status: 'complete', pushedAt: pushed, branch: 'main', warnings: [] } })) }));
+  await writeFile(path.join(cache, 'catalog.json'), JSON.stringify({ ...bundle, projects: bundle.projects.map((p) => {
+    const organization = p.id.startsWith(`${ORGANIZATION_OWNER}/`);
+    return { ...p, ownerId: organization ? ORGANIZATION.id : undefined, discovery: { status: 'complete', rootOnly: organization, pushedAt: pushed, branch: 'main', warnings: [] } };
+  }) }));
   const discovered = `${ORGANIZATION_OWNER}/brand-new`;
   client.repositories = async (owner) => {
     const curated = bundle.projects.filter((p) => p.id.startsWith(owner + '/')).map((p) => ({ full_name: p.id, id: p.repositoryId ?? legacyRepositoryId(p.id), owner: owner === ORGANIZATION_OWNER ? ORGANIZATION : undefined, private: false, fork: false, default_branch: 'main', pushed_at: pushed }));
-    if (owner === ORGANIZATION_OWNER) curated.push({ full_name: discovered, id: 29, owner: ORGANIZATION, private: false, fork: false, topics: ['agent-skill'], default_branch: 'main', pushed_at: pushed });
+    if (owner === ORGANIZATION_OWNER) curated.push({ full_name: discovered, id: 29, owner: ORGANIZATION, private: false, fork: false, topics: [], default_branch: 'main', pushed_at: pushed });
     return curated;
   };
   client.tree = async () => ({ sha: COMMIT_A, tree: [{ path: 'SKILL.md', mode: '100644', type: 'blob', sha: COMMIT_A, size: 100 }] });

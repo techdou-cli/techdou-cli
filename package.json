@@ -17,7 +17,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test test/archive.test.js test/skill.test.js test/store.test.js test/github.test.js test/catalog.test.js test/cli.test.js test/discovery.test.js",
+    "test": "node --test test/archive.test.js test/skill.test.js test/store.test.js test/github.test.js test/catalog.test.js test/cli.test.js test/discovery.test.js test/organization-sync.test.js",
     "check": "node scripts/check.js",
     "check:pack": "node scripts/check-pack.js",
     "prepublishOnly": "npm run check && npm test && npm run check:pack"

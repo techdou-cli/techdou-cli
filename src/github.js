@@ -171,10 +171,10 @@ export class GitHubClient {
     throw new CliError('catalog_limit', '仓库列表超过自动同步上限。');
   }
 
-  async tree(repo, ref) {
+  async tree(repo, ref, { recursive = true } = {}) {
     if (!REPOSITORY.test(repo) || typeof ref !== 'string' || !ref || /[\x00-\x1f]/.test(ref)) throw new CliError('invalid_source', '扫描来源无效。');
     this.assertRepositoryScope(repo);
-    const result = await this.api(`/repos/${repo}/git/trees/${encodeURIComponent(ref)}?recursive=1`);
+    const result = await this.api(`/repos/${repo}/git/trees/${encodeURIComponent(ref)}${recursive ? '?recursive=1' : ''}`);
     if (!result || !Array.isArray(result.tree) || !/^[a-f0-9]{40}$/.test(result.sha || '') || typeof result.truncated !== 'boolean') throw new CliError('invalid_response', 'GitHub 文件树数据无效。');
     if (result.truncated) throw new CliError('incomplete_tree', 'GitHub 文件树被截断，不能确认全部技能；保留原目录，稍后重试或直接按仓库安装。');
     return result;

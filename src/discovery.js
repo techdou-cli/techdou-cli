@@ -2,14 +2,18 @@ import { CliError } from './errors.js';
 import { parseSkill, excludedPath } from './skill.js';
 import { safeRelative } from './archive.js';
 
-export async function scanRepository(client, item) {
+export async function scanRepository(client, item, { rootOnly = false } = {}) {
   let tree;
-  try { tree = await client.tree(item.full_name, item.default_branch); }
+  try { tree = await client.tree(item.full_name, item.default_branch, { recursive: !rootOnly }); }
   catch (error) {
     if (item.size === 0 && error instanceof CliError && error.code === 'github_http' && error.details.httpStatus === 409) return { skills: [], audit: 'index_or_project', warnings: [], treeSha: null };
     throw error;
   }
-  const candidates = tree.tree.filter((entry) => entry && typeof entry.path === 'string' && entry.path.split('/').at(-1) === 'SKILL.md' && !excludedPath(entry.path.slice(0, -'SKILL.md'.length).replace(/\/$/, '')));
+  const candidates = tree.tree.filter((entry) => {
+    if (typeof entry?.path !== 'string') return false;
+    if (rootOnly) return entry.path === 'SKILL.md';
+    return entry.path.split('/').at(-1) === 'SKILL.md' && !excludedPath(entry.path.slice(0, -'SKILL.md'.length).replace(/\/$/, ''));
+  });
   if (candidates.length > 100) throw new CliError('discovery_limit', '仓库含超过 100 个技能入口，请按仓库子目录安装。');
   const skills = [], warnings = [];
   const counts = new Map();
