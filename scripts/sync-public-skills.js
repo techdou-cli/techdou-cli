@@ -4,6 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { GitHubClient } from '../src/github.js';
 import { scanRepository } from '../src/discovery.js';
 import { ORGANIZATION_OWNER, ORGANIZATION_ID, isPublicRepository, isRepositoryId, repositoryOwner, isTrustedRepository, legacyRepositoryId, PERSONAL_OWNER } from '../src/repositories.js';
+import { BEGIN_SHOWCASE, collectShowcase, renderShowcase } from './awesome-gallery.js';
 
 const SOURCE = 'Public standalone skills in the TechDou GitHub organization';
 const RETAIN_SCHEDULE_MS = 30 * 24 * 60 * 60 * 1000;
@@ -80,25 +81,35 @@ function markdownCell(value) {
     .replace(/[|\\`*_\[\]~@!]/g, (character) => `&#${character.charCodeAt(0)};`);
 }
 
-export function renderAwesome(readme, catalog, publicById) {
+export function eligibleAwesomeProjects(catalog, publicById) {
   if (catalog.schema !== 1 || catalog.source !== SOURCE || !Array.isArray(catalog.projects) ||
     !Number.isFinite(Date.parse(catalog.generatedAt))) throw new Error('The CLI has not published a valid organization catalog.');
+  const eligible = new Map();
+  for (const project of catalog.projects) {
+    const live = publicById.get(project.repositoryId);
+    if (!live || !isPublicRepository(live) || live.fork !== false || !isTrustedRepository(live.full_name, live.owner?.id) ||
+      repositoryOwner(live.full_name) !== ORGANIZATION_OWNER || live.full_name !== project.id ||
+      project.ownerId !== ORGANIZATION_ID || project.fork !== false || project.discovery?.rootOnly !== true ||
+      project.skills?.length !== 1 || project.skills[0].path !== '') continue;
+    if (eligible.has(project.id.toLowerCase())) throw new Error('Duplicate skill row in the published catalog.');
+    eligible.set(project.id.toLowerCase(), project);
+  }
+  return eligible;
+}
+
+export function renderAwesome(readme, catalog, publicById, presentations = new Map()) {
+  const eligible = eligibleAwesomeProjects(catalog, publicById);
   const normalized = readme.replace(/\r\n/g, '\n');
   const start = normalized.indexOf(BEGIN);
   const end = normalized.indexOf(END);
   if (start === -1 || end <= start || normalized.indexOf(BEGIN, start + BEGIN.length) !== -1 ||
     normalized.indexOf(END, end + END.length) !== -1) throw new Error('Expected one managed catalog block in the Awesome README.');
 
-  const eligible = new Map();
-  for (const project of catalog.projects) {
-    const live = publicById.get(project.repositoryId);
-    if (!live || live.full_name !== project.id || project.ownerId !== ORGANIZATION_ID || project.fork !== false ||
-      project.discovery?.rootOnly !== true || project.skills?.length !== 1 || project.skills[0].path !== '') continue;
-    if (eligible.has(project.id.toLowerCase())) throw new Error('Duplicate skill row in the published catalog.');
-    eligible.set(project.id.toLowerCase(), project);
-  }
   const curated = new Set();
+  const curatedGroups = new Map();
+  let headingGroup;
   const head = normalized.slice(0, start).split('\n').filter((line) => {
+    if (line.startsWith('### ')) headingGroup = line.split(' | ').at(1)?.trim();
     if (!line.startsWith('| **')) return true;
     const match = /\]\(https:\/\/github\.com\/([A-Za-z0-9-]+\/[A-Za-z0-9_.-]+)\)\s*\|$/.exec(line);
     if (!match) return true;
@@ -106,6 +117,7 @@ export function renderAwesome(readme, catalog, publicById) {
     if (!id.startsWith(ORGANIZATION_OWNER + '/')) return true;
     if (!eligible.has(id) || curated.has(id)) return false;
     curated.add(id);
+    if (headingGroup) curatedGroups.set(id, headingGroup);
     return true;
   }).join('\n');
   const additions = [...eligible].filter(([id]) => !curated.has(id)).map(([, project]) => project);
@@ -116,7 +128,10 @@ export function renderAwesome(readme, catalog, publicById) {
   ] : [];
   const tail = normalized.slice(end + END.length).replace(/\*\*共 \d+ 个 skill\*\*/, `**共 ${eligible.size} 个 skill**`);
   const contents = [BEGIN, `<!-- catalog-checked: ${catalog.generatedAt.slice(0, 10)} -->`, '', ...block, END].join('\n');
-  return { text: head + contents + tail, projects: eligible.size };
+  const result = head + contents + tail;
+  if (!result.includes(BEGIN_SHOWCASE)) return { text: result, projects: eligible.size };
+  return { text: renderShowcase(result, eligible, presentations, curatedGroups), projects: eligible.size,
+    showcase: [...eligible.keys()].filter((id) => presentations.has(id)).length };
 }
 
 async function main() {
@@ -134,9 +149,20 @@ async function main() {
     const file = path.join(target, 'README.md');
     const original = await readFile(file, 'utf8');
     const catalog = JSON.parse(await readFile(sourceCatalog, 'utf8'));
-    const rendered = renderAwesome(original, catalog, await publicOrganizationRepositories(client));
+    let live = await publicOrganizationRepositories(client);
+    let presentations;
+    if (original.includes(BEGIN_SHOWCASE)) {
+      presentations = await collectShowcase(client, eligibleAwesomeProjects(catalog, live), live);
+      const latest = await publicOrganizationRepositories(client);
+      for (const repo of latest.values()) {
+        if (repo.default_branch !== live.get(repo.id)?.default_branch) presentations.delete(repo.full_name.toLowerCase());
+      }
+      live = latest;
+    }
+    const rendered = renderAwesome(original, catalog, live, presentations);
     if (rendered.text !== original.replace(/\r\n/g, '\n')) await writeFile(file, rendered.text, 'utf8');
     console.log(`Public Awesome index entries: ${rendered.projects}`);
+    if (rendered.showcase !== undefined) console.log(`Public showcase entries: ${rendered.showcase}`);
   } else {
     throw new Error('Usage: sync-public-skills.js cli <repo> | awesome <repo> <CLI catalog JSON>');
   }
