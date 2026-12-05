@@ -1,6 +1,6 @@
 # TechDou CLI
 
-TechDou 开源 Agent Skill 的管理与维护工具。发现、安装和更新 [techdou](https://github.com/techdou) 的公开技能，记录安装来源与版本，检查本地修改，并安全卸载。
+TechDou 开源 Agent Skill 的管理与维护工具。发现、安装和更新 [techdou-cli](https://github.com/techdou-cli) 的公开技能，记录安装来源与版本，检查本地修改，并安全卸载。
 
 - 默认安装到共享技能目录 `~/.agents/skills`。
 - 内置 42 个技能仓库，支持仓库短名、技能名称和 GitHub URL。
@@ -15,16 +15,16 @@ CLI 的 npm 包包含安装器和技能清单；技能内容从各自公开 GitH
 当前版本为 **0.2.0**，尚未发布到 npm。现在可以直接从 GitHub 运行，需要本机安装 Node.js 22+ 和 Git：
 
 ```sh
-npx --yes github:techdou/techdou-cli help
-npx --yes github:techdou/techdou-cli list
-npx --yes github:techdou/techdou-cli info edu-image-prompt
-npx --yes github:techdou/techdou-cli install edu-image-prompt
+npx --yes github:techdou-cli/techdou-cli help
+npx --yes github:techdou-cli/techdou-cli list
+npx --yes github:techdou-cli/techdou-cli info edu-image-prompt
+npx --yes github:techdou-cli/techdou-cli install edu-image-prompt
 ```
 
 也可以全局安装 CLI，随后直接使用 `techdou`：
 
 ```sh
-npm install --global github:techdou/techdou-cli
+npm install --global github:techdou-cli/techdou-cli
 techdou --version
 techdou list
 techdou install edu-image-prompt
@@ -57,7 +57,7 @@ techdou install edu-image-prompt --to ./test-skills
 ```sh
 techdou search 语音
 techdou install agnes-ai-generation
-techdou install techdou/paper-reading
+techdou install techdou-cli/paper-reading
 techdou update --check
 techdou update paper-reading
 techdou remove paper-reading --yes
@@ -83,7 +83,7 @@ techdou update --check --json
 
 后续自动加入技能列表的新仓库必须同时满足：
 
-1. 属于 GitHub `techdou` 账号且公开。
+1. 属于 GitHub techdou-cli 组织或 techdou 个人账号，且公开。
 2. GitHub 元数据的 `fork` 为 `false`。
 3. 仓库 Topics 包含 `agent-skill`。
 4. 根目录或子目录存在通过格式、大小与路径检查的 `SKILL.md`。
@@ -99,7 +99,7 @@ techdou install 新技能名
 
 刷新会验证新增或有变化的仓库，复用已完成且默认分支与 `pushed_at` 均未变化的扫描。已确认的技能改名和入口删除会同步到目录。网络故障、仓库不可见或限流时保留已知入口，并报告失败或待扫描项；再次刷新继续。
 
-刷新不会后台监听 GitHub push，也不会自动安装或更新本地技能。尚未收录的 techdou 公开技能可以通过完整仓库 URL 显式安装，但不会因此自动进入默认清单。其他账号和私有仓库的新安装会被拒绝。
+刷新不会后台监听 GitHub push，也不会自动安装或更新本地技能。尚未收录的受支持账号公开技能可以通过完整仓库 URL 显式安装，但不会因此自动进入默认清单。已迁移的技能会按 GitHub 仓库 ID 校验来源，旧安装仍可更新。
 
 目前的“维护”包括目录同步和本地安装维护，不修改、提交或发布上游技能仓库。
 
@@ -124,13 +124,13 @@ techdou install edu-image-prompt --to "$env:USERPROFILE\.agents\skills"
 techdou status --to "D:\Agent Skills"
 ```
 
-安装来源可用技能名、`techdou/仓库名`、HTTPS GitHub 仓库 URL 或 tree 子目录 URL。多技能仓库需明确选择 `--skill` 或 `--all`；同名入口可用 `--path` 精确选择。
+安装来源可用技能名、`techdou-cli/仓库名`、HTTPS GitHub 仓库 URL 或 tree 子目录 URL。多技能仓库需明确选择 `--skill` 或 `--all`；同名入口可用 `--path` 精确选择。
 
 ```sh
-techdou install techdou/edu-image-prompt --ref main
-techdou install https://github.com/techdou/edu-image-prompt/tree/main
-techdou install techdou/example-skills --skill example --path skills/example
-techdou install techdou/example-skills --all
+techdou install techdou-cli/edu-image-prompt --ref main
+techdou install https://github.com/techdou-cli/edu-image-prompt/tree/main
+techdou install techdou-cli/example-skills --skill example --path skills/example
+techdou install techdou-cli/example-skills --all
 techdou update edu-image-prompt --ref main
 ```
 
@@ -164,7 +164,7 @@ techdou update edu-image-prompt --ref main
 ## 开发
 
 ```sh
-git clone https://github.com/techdou/techdou-cli.git
+git clone https://github.com/techdou-cli/techdou-cli.git
 cd techdou-cli
 npm ci --ignore-scripts
 node bin/techdou.js list

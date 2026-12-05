@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T12:44:16.135Z",
+  "generatedAt": "2026-12-05T13:00:21.882Z",
   "source": "Verified standalone public skills",
   "projects": [
     {
-      "id": "techdou/agnes-ai-generation-skill",
-      "url": "https://github.com/techdou/agnes-ai-generation-skill",
+      "id": "techdou-cli/agnes-ai-generation-skill",
+      "url": "https://github.com/techdou-cli/agnes-ai-generation-skill",
       "description": "调 Agnes AI / Sapiens 的文本/图像/视频 API（带自更新防护）",
       "category": "skill",
       "tags": [
@@ -31,8 +31,8 @@
       "repositoryId": 1303806727
     },
     {
-      "id": "techdou/ai-promo-video",
-      "url": "https://github.com/techdou/ai-promo-video",
+      "id": "techdou-cli/ai-promo-video",
+      "url": "https://github.com/techdou-cli/ai-promo-video",
       "description": "端到端 AI 宣传片：选型调研→营销文案→分镜提示词→配音",
       "category": "skill",
       "tags": [
@@ -56,8 +56,8 @@
       "repositoryId": 1314273287
     },
     {
-      "id": "techdou/boson-ai-skill",
-      "url": "https://github.com/techdou/boson-ai-skill",
+      "id": "techdou-cli/boson-ai-skill",
+      "url": "https://github.com/techdou-cli/boson-ai-skill",
       "description": "Boson AI：Higgs TTS 3 语音合成（102 语言）+ Higgs Avatar 数字人口播",
       "category": "skill",
       "tags": [
@@ -84,8 +84,8 @@
       "repositoryId": 1301321386
     },
     {
-      "id": "techdou/cf-ops",
-      "url": "https://github.com/techdou/cf-ops",
+      "id": "techdou-cli/cf-ops",
+      "url": "https://github.com/techdou-cli/cf-ops",
       "description": "用 cf 命令操作 Cloudflare 平台（DNS/Workers/WAF/R2 等）时",
       "category": "skill",
       "tags": [
@@ -111,9 +111,9 @@
       "repositoryId": 1403450562
     },
     {
-      "id": "techdou/chinese-professional-docx",
+      "id": "techdou-cli/chinese-professional-docx",
       "repositoryId": 1444142049,
-      "url": "https://github.com/techdou/chinese-professional-docx",
+      "url": "https://github.com/techdou-cli/chinese-professional-docx",
       "description": "制作、排版与核验中文和中英混排的 Word 文档。",
       "category": "skill",
       "tags": [
@@ -136,9 +136,9 @@
       "registration": "curated"
     },
     {
-      "id": "techdou/classroom-annotator",
+      "id": "techdou-cli/classroom-annotator",
       "repositoryId": 1336353065,
-      "url": "https://github.com/techdou/classroom-annotator",
+      "url": "https://github.com/techdou-cli/classroom-annotator",
       "description": "用操作、行为和活动三级结构标注课堂教学视频。",
       "category": "skill",
       "tags": [
@@ -161,8 +161,8 @@
       "registration": "curated"
     },
     {
-      "id": "techdou/codex-delegate",
-      "url": "https://github.com/techdou/codex-delegate",
+      "id": "techdou-cli/codex-delegate",
+      "url": "https://github.com/techdou-cli/codex-delegate",
       "description": "把有边界的子任务委派给本地 Codex CLI，保持会话连续",
       "category": "skill",
       "tags": [
@@ -189,8 +189,8 @@
       "repositoryId": 1363041597
     },
     {
-      "id": "techdou/coze-ai-models",
-      "url": "https://github.com/techdou/coze-ai-models",
+      "id": "techdou-cli/coze-ai-models",
+      "url": "https://github.com/techdou-cli/coze-ai-models",
       "description": "调 Coze 全家桶：LLM 对话/视觉、Seedream 生图、Seedance 生视频、TTS/ASR、向量",
       "category": "skill",
       "tags": [
@@ -216,9 +216,9 @@
       "repositoryId": 1363041320
     },
     {
-      "id": "techdou/developing-coze-apps",
+      "id": "techdou-cli/developing-coze-apps",
       "repositoryId": 1336368585,
-      "url": "https://github.com/techdou/developing-coze-apps",
+      "url": "https://github.com/techdou-cli/developing-coze-apps",
       "description": "开发和交付扣子编程项目，覆盖架构、功能和部署维护。",
       "category": "skill",
       "tags": [
@@ -243,8 +243,8 @@
       "registration": "curated"
     },
     {
-      "id": "techdou/dou-ai-course-video",
-      "url": "https://github.com/techdou/dou-ai-course-video",
+      "id": "techdou-cli/dou-ai-course-video",
+      "url": "https://github.com/techdou-cli/dou-ai-course-video",
       "description": "按 ChatCut 完整流程剪豆懂AI 课程成片",
       "category": "skill",
       "tags": [
@@ -271,8 +271,8 @@
       "repositoryId": 1329109098
     },
     {
-      "id": "techdou/dou-tone",
-      "url": "https://github.com/techdou/dou-tone",
+      "id": "techdou-cli/dou-tone",
+      "url": "https://github.com/techdou-cli/dou-tone",
       "description": "中文写作润色与改写：科研、报告、教学材料、公众号等场景的个人文风规范（L1 校对至 L5 成稿五档）",
       "category": "skill",
       "tags": [
@@ -296,8 +296,8 @@
       "repositoryId": 1371415861
     },
     {
-      "id": "techdou/douip-illustrations",
-      "url": "https://github.com/techdou/douip-illustrations",
+      "id": "techdou-cli/douip-illustrations",
+      "url": "https://github.com/techdou-cli/douip-illustrations",
       "description": "生成豆懂AI 品牌风插画（橙咖啡豆 IP、社论插图）",
       "category": "skill",
       "tags": [
@@ -323,8 +323,8 @@
       "repositoryId": 1314275087
     },
     {
-      "id": "techdou/download-paper-collection",
-      "url": "https://github.com/techdou/download-paper-collection",
+      "id": "techdou-cli/download-paper-collection",
+      "url": "https://github.com/techdou-cli/download-paper-collection",
       "description": "从 Excel 文献清单批量下载论文（PDF/URL/DOI/arXiv 混合）",
       "category": "skill",
       "tags": [
@@ -351,8 +351,8 @@
       "repositoryId": 1314275702
     },
     {
-      "id": "techdou/edu-image-prompt",
-      "url": "https://github.com/techdou/edu-image-prompt",
+      "id": "techdou-cli/edu-image-prompt",
+      "url": "https://github.com/techdou-cli/edu-image-prompt",
       "description": "知识点转成教学优化的生图提示词",
       "category": "skill",
       "tags": [
@@ -376,8 +376,8 @@
       "repositoryId": 1286888154
     },
     {
-      "id": "techdou/feishu-bitable",
-      "url": "https://github.com/techdou/feishu-bitable",
+      "id": "techdou-cli/feishu-bitable",
+      "url": "https://github.com/techdou-cli/feishu-bitable",
       "description": "表单/数据要落飞书多维表格、或接入「能力授权+资源授权」双层权限 SaaS 时",
       "category": "skill",
       "tags": [
@@ -403,8 +403,8 @@
       "repositoryId": 1403450712
     },
     {
-      "id": "techdou/gemini-delegate",
-      "url": "https://github.com/techdou/gemini-delegate",
+      "id": "techdou-cli/gemini-delegate",
+      "url": "https://github.com/techdou-cli/gemini-delegate",
       "description": "委派本地 Gemini CLI（Antigravity 优先）干活，尤其 PDF/多模态评审",
       "category": "skill",
       "tags": [
@@ -431,8 +431,8 @@
       "repositoryId": 1363041732
     },
     {
-      "id": "techdou/html-asset-toolkit",
-      "url": "https://github.com/techdou/html-asset-toolkit",
+      "id": "techdou-cli/html-asset-toolkit",
+      "url": "https://github.com/techdou-cli/html-asset-toolkit",
       "description": "HTML/静态构建打包成一个可携带单文件（图片内嵌等）",
       "category": "skill",
       "tags": [
@@ -458,8 +458,8 @@
       "repositoryId": 1265331407
     },
     {
-      "id": "techdou/image2-api",
-      "url": "https://github.com/techdou/image2-api",
+      "id": "techdou-cli/image2-api",
+      "url": "https://github.com/techdou-cli/image2-api",
       "description": "OpenAI 兼容接口生图/改图，多供应商回退",
       "category": "skill",
       "tags": [
@@ -486,8 +486,8 @@
       "repositoryId": 1298842382
     },
     {
-      "id": "techdou/interactive-doc-builder",
-      "url": "https://github.com/techdou/interactive-doc-builder",
+      "id": "techdou-cli/interactive-doc-builder",
+      "url": "https://github.com/techdou-cli/interactive-doc-builder",
       "description": "长文档/讨论转成交互式单文件 HTML 仪表盘",
       "category": "skill",
       "tags": [
@@ -511,8 +511,8 @@
       "repositoryId": 1314274813
     },
     {
-      "id": "techdou/koubo-clean",
-      "url": "https://github.com/techdou/koubo-clean",
+      "id": "techdou-cli/koubo-clean",
+      "url": "https://github.com/techdou-cli/koubo-clean",
       "description": "口播视频逐字清理：只剪嘴瓢口误，不删内容",
       "category": "skill",
       "tags": [
@@ -536,8 +536,8 @@
       "repositoryId": 1329109175
     },
     {
-      "id": "techdou/md-image-uploader",
-      "url": "https://github.com/techdou/md-image-uploader",
+      "id": "techdou-cli/md-image-uploader",
+      "url": "https://github.com/techdou-cli/md-image-uploader",
       "description": "Markdown 图片批量上传图床（R2/OSS/COS/七牛）并改写 CDN 链接",
       "category": "skill",
       "tags": [
@@ -564,8 +564,8 @@
       "repositoryId": 1294025083
     },
     {
-      "id": "techdou/media-transcribe",
-      "url": "https://github.com/techdou/media-transcribe",
+      "id": "techdou-cli/media-transcribe",
+      "url": "https://github.com/techdou-cli/media-transcribe",
       "description": "本地音视频转录+时间戳（Qwen3-ASR），数据不出机器",
       "category": "skill",
       "tags": [
@@ -591,8 +591,8 @@
       "repositoryId": 1329109251
     },
     {
-      "id": "techdou/mimo-audio-skill",
-      "url": "https://github.com/techdou/mimo-audio-skill",
+      "id": "techdou-cli/mimo-audio-skill",
+      "url": "https://github.com/techdou-cli/mimo-audio-skill",
       "description": "讲稿转 MiMo 语音播报音频，含 ASR 质检",
       "category": "skill",
       "tags": [
@@ -618,8 +618,8 @@
       "repositoryId": 1286887980
     },
     {
-      "id": "techdou/mono-diagram",
-      "url": "https://github.com/techdou/mono-diagram",
+      "id": "techdou-cli/mono-diagram",
+      "url": "https://github.com/techdou-cli/mono-diagram",
       "description": "论文/报告要黑白学术图：Mermaid/SVG 转高清 PNG",
       "category": "skill",
       "tags": [
@@ -647,8 +647,8 @@
       "repositoryId": 1286888065
     },
     {
-      "id": "techdou/objstore",
-      "url": "https://github.com/techdou/objstore",
+      "id": "techdou-cli/objstore",
+      "url": "https://github.com/techdou-cli/objstore",
       "description": "S3 兼容对象存储操作：AWS S3/R2/OSS/COS/MinIO/B2/Wasabi",
       "category": "skill",
       "tags": [
@@ -672,8 +672,8 @@
       "repositoryId": 1304602275
     },
     {
-      "id": "techdou/omml-formula-skill",
-      "url": "https://github.com/techdou/omml-formula-skill",
+      "id": "techdou-cli/omml-formula-skill",
+      "url": "https://github.com/techdou-cli/omml-formula-skill",
       "description": "LaTeX 公式转成 Word/PPT 里可编辑的原生公式（OMML）",
       "category": "skill",
       "tags": [
@@ -699,8 +699,8 @@
       "repositoryId": 1290163503
     },
     {
-      "id": "techdou/paper-reading",
-      "url": "https://github.com/techdou/paper-reading",
+      "id": "techdou-cli/paper-reading",
+      "url": "https://github.com/techdou-cli/paper-reading",
       "description": "精读论文，产出带公式/图表/批注回写的结构化 HTML",
       "category": "skill",
       "tags": [
@@ -726,8 +726,8 @@
       "repositoryId": 1314272904
     },
     {
-      "id": "techdou/pet-reskin",
-      "url": "https://github.com/techdou/pet-reskin",
+      "id": "techdou-cli/pet-reskin",
+      "url": "https://github.com/techdou-cli/pet-reskin",
       "description": "给 canvas-pet 桌宠自动生成整套新角色皮肤（9 张精灵图+配置）",
       "category": "skill",
       "tags": [
@@ -753,8 +753,8 @@
       "repositoryId": 1270871180
     },
     {
-      "id": "techdou/poly-tts",
-      "url": "https://github.com/techdou/poly-tts",
+      "id": "techdou-cli/poly-tts",
+      "url": "https://github.com/techdou-cli/poly-tts",
       "description": "macOS Apple Silicon 本地零样本克隆音色 TTS（CosyVoice3）",
       "category": "skill",
       "tags": [
@@ -782,8 +782,8 @@
       "repositoryId": 1344240164
     },
     {
-      "id": "techdou/ppt-studio",
-      "url": "https://github.com/techdou/ppt-studio",
+      "id": "techdou-cli/ppt-studio",
+      "url": "https://github.com/techdou-cli/ppt-studio",
       "description": "离线 python-pptx 建 PPT/幻灯片/海报，含 OMML 公式渲染",
       "category": "skill",
       "tags": [
@@ -810,8 +810,8 @@
       "repositoryId": 1377223201
     },
     {
-      "id": "techdou/qqmusic-decrypt",
-      "url": "https://github.com/techdou/qqmusic-decrypt",
+      "id": "techdou-cli/qqmusic-decrypt",
+      "url": "https://github.com/techdou-cli/qqmusic-decrypt",
       "description": "QQ音乐加密音频解密为 FLAC/OGG/MP3 个人备份",
       "category": "skill",
       "tags": [
@@ -835,8 +835,8 @@
       "repositoryId": 1363041475
     },
     {
-      "id": "techdou/relay-studio-media",
-      "url": "https://github.com/techdou/relay-studio-media",
+      "id": "techdou-cli/relay-studio-media",
+      "url": "https://github.com/techdou-cli/relay-studio-media",
       "description": "经 Relay Studio 代理生图/生视频，按能力路由模型",
       "category": "skill",
       "tags": [
@@ -862,8 +862,8 @@
       "repositoryId": 1336372200
     },
     {
-      "id": "techdou/remotion-video",
-      "url": "https://github.com/techdou/remotion-video",
+      "id": "techdou-cli/remotion-video",
+      "url": "https://github.com/techdou-cli/remotion-video",
       "description": "SRT 字幕生成 Remotion 编程视频（MCP Server + 异步队列 + TTS）",
       "category": "skill",
       "tags": [
@@ -890,8 +890,8 @@
       "repositoryId": 1299548053
     },
     {
-      "id": "techdou/remove-checkerboard",
-      "url": "https://github.com/techdou/remove-checkerboard",
+      "id": "techdou-cli/remove-checkerboard",
+      "url": "https://github.com/techdou-cli/remove-checkerboard",
       "description": "去掉假透明棋盘格/白底，产出真透明 PNG（BiRefNet/rembg）",
       "category": "skill",
       "tags": [
@@ -917,8 +917,8 @@
       "repositoryId": 1314274969
     },
     {
-      "id": "techdou/research-paper-hub",
-      "url": "https://github.com/techdou/research-paper-hub",
+      "id": "techdou-cli/research-paper-hub",
+      "url": "https://github.com/techdou-cli/research-paper-hub",
       "description": "科研任务总入口：文献/精读/实验/写作/审稿/rebuttal 路由到 30 个 playbook",
       "category": "skill",
       "tags": [
@@ -944,8 +944,8 @@
       "repositoryId": 1375690899
     },
     {
-      "id": "techdou/research-visual-analytics",
-      "url": "https://github.com/techdou/research-visual-analytics",
+      "id": "techdou-cli/research-visual-analytics",
+      "url": "https://github.com/techdou-cli/research-visual-analytics",
       "description": "设计/审查科研可视分析工作区（编码正确性、联动契约、统计完整性）",
       "category": "skill",
       "tags": [
@@ -974,8 +974,8 @@
       "repositoryId": 1393366418
     },
     {
-      "id": "techdou/surge-publish",
-      "url": "https://github.com/techdou/surge-publish",
+      "id": "techdou-cli/surge-publish",
+      "url": "https://github.com/techdou-cli/surge-publish",
       "description": "静态项目发布到 surge.sh，非交互、支持回滚",
       "category": "skill",
       "tags": [
@@ -1001,8 +1001,8 @@
       "repositoryId": 1304250265
     },
     {
-      "id": "techdou/typora-html-enhancer",
-      "url": "https://github.com/techdou/typora-html-enhancer",
+      "id": "techdou-cli/typora-html-enhancer",
+      "url": "https://github.com/techdou-cli/typora-html-enhancer",
       "description": "Typora 导出的 HTML 加目录侧栏/多主题/进度条",
       "category": "skill",
       "tags": [
@@ -1026,8 +1026,8 @@
       "repositoryId": 1286888102
     },
     {
-      "id": "techdou/visualization-innovation",
-      "url": "https://github.com/techdou/visualization-innovation",
+      "id": "techdou-cli/visualization-innovation",
+      "url": "https://github.com/techdou-cli/visualization-innovation",
       "description": "图表二创、设计新视图、多图联动创新、评估 novelty 边界",
       "category": "skill",
       "tags": [
@@ -1056,8 +1056,8 @@
       "repositoryId": 1393365522
     },
     {
-      "id": "techdou/whiteboard-video",
-      "url": "https://github.com/techdou/whiteboard-video",
+      "id": "techdou-cli/whiteboard-video",
+      "url": "https://github.com/techdou-cli/whiteboard-video",
       "description": "生成白板手绘讲解视频，三种模式",
       "category": "skill",
       "tags": [
@@ -1083,8 +1083,8 @@
       "repositoryId": 1314273706
     },
     {
-      "id": "techdou/wsl-operations",
-      "url": "https://github.com/techdou/wsl-operations",
+      "id": "techdou-cli/wsl-operations",
+      "url": "https://github.com/techdou-cli/wsl-operations",
       "description": "从 Windows 操作 WSL：安装、配置、修复、CUDA/ML 实验、健康检查时",
       "category": "skill",
       "tags": [
@@ -1112,9 +1112,9 @@
       "repositoryId": 1403450329
     },
     {
-      "id": "techdou/zcode-delegate",
+      "id": "techdou-cli/zcode-delegate",
       "repositoryId": 1434706663,
-      "url": "https://github.com/techdou/zcode-delegate",
+      "url": "https://github.com/techdou-cli/zcode-delegate",
       "description": "通过本机 ZCode 委派边界清楚的开发和审查任务。",
       "category": "skill",
       "tags": [
