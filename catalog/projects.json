@@ -1,10 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T13:00:21.882Z",
-  "source": "Verified standalone public skills",
+  "generatedAt": "2026-12-05T13:19:39.222Z",
+  "source": "Public standalone skills in the TechDou GitHub organization",
   "projects": [
     {
       "id": "techdou-cli/agnes-ai-generation-skill",
+      "repositoryId": 1303806727,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/agnes-ai-generation-skill",
       "description": "调 Agnes AI / Sapiens 的文本/图像/视频 API（带自更新防护）",
       "category": "skill",
@@ -24,14 +26,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1303806727
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:29Z",
+        "treeSha": "530a1c0f78e9caa2f2bfac1788ecad389fa49eb6",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/ai-promo-video",
+      "repositoryId": 1314273287,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/ai-promo-video",
       "description": "端到端 AI 宣传片：选型调研→营销文案→分镜提示词→配音",
       "category": "skill",
@@ -49,14 +61,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1314273287
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:29Z",
+        "treeSha": "5258b918f170fe1501f84f6eba078d43a0465135",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/boson-ai-skill",
+      "repositoryId": 1301321386,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/boson-ai-skill",
       "description": "Boson AI：Higgs TTS 3 语音合成（102 语言）+ Higgs Avatar 数字人口播",
       "category": "skill",
@@ -69,22 +91,31 @@
           "path": "",
           "version": "1.1.0",
           "warnings": [
-            "credentials_may_be_required",
-            "runtime_docs_preserved"
+            "credentials_may_be_required"
           ]
         }
       ],
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1301321386
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:29Z",
+        "treeSha": "6c026c330a82abb30ebe411c8b031c56f4b6049c",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/cf-ops",
+      "repositoryId": 1403450562,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/cf-ops",
       "description": "用 cf 命令操作 Cloudflare 平台（DNS/Workers/WAF/R2 等）时",
       "category": "skill",
@@ -104,15 +135,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1403450562
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-03T18:09:51Z",
+        "treeSha": "e33bf397e266153aa4cd0f795b44c674aea26de8",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/chinese-professional-docx",
       "repositoryId": 1444142049,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/chinese-professional-docx",
       "description": "制作、排版与核验中文和中英混排的 Word 文档。",
       "category": "skill",
@@ -124,20 +164,32 @@
           "name": "chinese-professional-docx",
           "path": "",
           "version": "1.7.0",
-          "warnings": []
+          "warnings": [
+            "runtime_dependencies"
+          ]
         }
       ],
       "defaultBranch": "main",
       "license": null,
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:28Z",
+        "treeSha": "8f06d115a6ffb860d5c496a730d2f9bee0ef204e",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/classroom-annotator",
       "repositoryId": 1336353065,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/classroom-annotator",
       "description": "用操作、行为和活动三级结构标注课堂教学视频。",
       "category": "skill",
@@ -153,15 +205,26 @@
         }
       ],
       "defaultBranch": "main",
-      "license": null,
+      "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-26T18:10:39Z",
+        "treeSha": "3c18f1f6d6981015f1208440f0fc1d7093e2e42d",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/codex-delegate",
+      "repositoryId": 1363041597,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/codex-delegate",
       "description": "把有边界的子任务委派给本地 Codex CLI，保持会话连续",
       "category": "skill",
@@ -182,14 +245,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1363041597
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-26T18:10:43Z",
+        "treeSha": "5d04573c7173a8b7064ae932b9ee6fe00efaaa91",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/coze-ai-models",
+      "repositoryId": 1363041320,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/coze-ai-models",
       "description": "调 Coze 全家桶：LLM 对话/视觉、Seedream 生图、Seedance 生视频、TTS/ASR、向量",
       "category": "skill",
@@ -209,15 +282,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1363041320
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:29Z",
+        "treeSha": "17e2a0d87cd26e11d96f5c6b4752df986726cbef",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/developing-coze-apps",
       "repositoryId": 1336368585,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/developing-coze-apps",
       "description": "开发和交付扣子编程项目，覆盖架构、功能和部署维护。",
       "category": "skill",
@@ -235,15 +317,26 @@
         }
       ],
       "defaultBranch": "main",
-      "license": null,
+      "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:31Z",
+        "treeSha": "3945f225c3a8f98c1c14bef77a7fff7c27864224",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/dou-ai-course-video",
+      "repositoryId": 1329109098,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/dou-ai-course-video",
       "description": "按 ChatCut 完整流程剪豆懂AI 课程成片",
       "category": "skill",
@@ -256,7 +349,6 @@
           "path": "",
           "version": null,
           "warnings": [
-            "platform_specific_scripts",
             "credentials_may_be_required"
           ]
         }
@@ -264,14 +356,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1329109098
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-26T18:10:54Z",
+        "treeSha": "089a3ff92fb17a5bfe2f2ef3e8b72521c206973d",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/dou-tone",
+      "repositoryId": 1371415861,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/dou-tone",
       "description": "中文写作润色与改写：科研、报告、教学材料、公众号等场景的个人文风规范（L1 校对至 L5 成稿五档）",
       "category": "skill",
@@ -289,14 +391,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1371415861
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:33Z",
+        "treeSha": "47f3297b5f5d0e517459614554c822ae2ab4d5b3",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/douip-illustrations",
+      "repositoryId": 1314275087,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/douip-illustrations",
       "description": "生成豆懂AI 品牌风插画（橙咖啡豆 IP、社论插图）",
       "category": "skill",
@@ -316,14 +428,24 @@
       "defaultBranch": "main",
       "license": "NOASSERTION",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1314275087
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-08-09T11:52:01Z",
+        "treeSha": "56a8281698967222e313d58f31a7271fa2848c46",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/download-paper-collection",
+      "repositoryId": 1314275702,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/download-paper-collection",
       "description": "从 Excel 文献清单批量下载论文（PDF/URL/DOI/arXiv 混合）",
       "category": "skill",
@@ -344,14 +466,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1314275702
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:41Z",
+        "treeSha": "659a040de5f390c684a35b08a2e7a2dffa24a754",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/edu-image-prompt",
+      "repositoryId": 1286888154,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/edu-image-prompt",
       "description": "知识点转成教学优化的生图提示词",
       "category": "skill",
@@ -369,14 +501,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1286888154
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-08-09T11:51:53Z",
+        "treeSha": "04ea58332450f15c1345a1c83847b24381f67484",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/feishu-bitable",
+      "repositoryId": 1403450712,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/feishu-bitable",
       "description": "表单/数据要落飞书多维表格、或接入「能力授权+资源授权」双层权限 SaaS 时",
       "category": "skill",
@@ -396,14 +538,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1403450712
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-03T17:12:59Z",
+        "treeSha": "ec872bb8f92fb7269faadc86b2e8dc7d0aaef2a9",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/gemini-delegate",
+      "repositoryId": 1363041732,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/gemini-delegate",
       "description": "委派本地 Gemini CLI（Antigravity 优先）干活，尤其 PDF/多模态评审",
       "category": "skill",
@@ -424,14 +576,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1363041732
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-27T04:23:07Z",
+        "treeSha": "9b4af31f3e08d21e39768f1355ac5621e0a294bb",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/html-asset-toolkit",
+      "repositoryId": 1265331407,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/html-asset-toolkit",
       "description": "HTML/静态构建打包成一个可携带单文件（图片内嵌等）",
       "category": "skill",
@@ -451,14 +613,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1265331407
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:30:59Z",
+        "treeSha": "f3455a0be4eaa3491666d47aa641631fb02f8640",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/image2-api",
+      "repositoryId": 1298842382,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/image2-api",
       "description": "OpenAI 兼容接口生图/改图，多供应商回退",
       "category": "skill",
@@ -479,14 +651,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1298842382
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:37Z",
+        "treeSha": "dead87a96cb581819c79d5ce9403720b1891e04b",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/interactive-doc-builder",
+      "repositoryId": 1314274813,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/interactive-doc-builder",
       "description": "长文档/讨论转成交互式单文件 HTML 仪表盘",
       "category": "skill",
@@ -504,14 +686,24 @@
       "defaultBranch": "main",
       "license": null,
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1314274813
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:00:56Z",
+        "treeSha": "4816884a88993a21d64217369f3c03233861c467",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/koubo-clean",
+      "repositoryId": 1329109175,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/koubo-clean",
       "description": "口播视频逐字清理：只剪嘴瓢口误，不删内容",
       "category": "skill",
@@ -529,14 +721,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1329109175
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-26T18:14:11Z",
+        "treeSha": "112652aeab9896ab2fc4241b5ee4d04518bf74ee",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/md-image-uploader",
+      "repositoryId": 1294025083,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/md-image-uploader",
       "description": "Markdown 图片批量上传图床（R2/OSS/COS/七牛）并改写 CDN 链接",
       "category": "skill",
@@ -557,14 +759,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1294025083
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:16:30Z",
+        "treeSha": "6ec01cbfe48ed977d03e7829b6e1d988996c4cc4",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/media-transcribe",
+      "repositoryId": 1329109251,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/media-transcribe",
       "description": "本地音视频转录+时间戳（Qwen3-ASR），数据不出机器",
       "category": "skill",
@@ -584,14 +796,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1329109251
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:37Z",
+        "treeSha": "97e66744fb7238a3ba1610058847ca089450e0d2",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/mimo-audio-skill",
+      "repositoryId": 1286887980,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/mimo-audio-skill",
       "description": "讲稿转 MiMo 语音播报音频，含 ASR 质检",
       "category": "skill",
@@ -604,21 +826,32 @@
           "path": "",
           "version": "2.4.2",
           "warnings": [
-            "runtime_dependencies"
+            "runtime_dependencies",
+            "credentials_may_be_required"
           ]
         }
       ],
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1286887980
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:38Z",
+        "treeSha": "a96353d47da21450300b3699b138d9f61a3d6a14",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/mono-diagram",
+      "repositoryId": 1286888065,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/mono-diagram",
       "description": "论文/报告要黑白学术图：Mermaid/SVG 转高清 PNG",
       "category": "skill",
@@ -631,23 +864,31 @@
           "path": "",
           "version": null,
           "warnings": [
-            "platform_specific_scripts",
-            "runtime_dependencies",
-            "runtime_docs_preserved"
+            "runtime_dependencies"
           ]
         }
       ],
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1286888065
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:17:01Z",
+        "treeSha": "c2a86a8f95c5e6da998e04e0f7bb746950e7ec6f",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/objstore",
+      "repositoryId": 1304602275,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/objstore",
       "description": "S3 兼容对象存储操作：AWS S3/R2/OSS/COS/MinIO/B2/Wasabi",
       "category": "skill",
@@ -665,14 +906,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1304602275
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:16:57Z",
+        "treeSha": "e4dde66d9ccd545720cf37cd93333bb796ef9496",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/omml-formula-skill",
+      "repositoryId": 1290163503,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/omml-formula-skill",
       "description": "LaTeX 公式转成 Word/PPT 里可编辑的原生公式（OMML）",
       "category": "skill",
@@ -692,14 +943,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1290163503
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:16:42Z",
+        "treeSha": "2274686caa425a35620a3b3799cbbc7367be1ac7",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/paper-reading",
+      "repositoryId": 1314272904,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/paper-reading",
       "description": "精读论文，产出带公式/图表/批注回写的结构化 HTML",
       "category": "skill",
@@ -719,14 +980,24 @@
       "defaultBranch": "main",
       "license": "Apache-2.0",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1314272904
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-25T17:34:39Z",
+        "treeSha": "7ca4642b42c77ce32c638591292f1527c343850d",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/pet-reskin",
+      "repositoryId": 1270871180,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/pet-reskin",
       "description": "给 canvas-pet 桌宠自动生成整套新角色皮肤（9 张精灵图+配置）",
       "category": "skill",
@@ -746,14 +1017,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1270871180
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:16:34Z",
+        "treeSha": "23ce1fa31b48492ab05808f5ae62ecafc4d4917b",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/poly-tts",
+      "repositoryId": 1344240164,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/poly-tts",
       "description": "macOS Apple Silicon 本地零样本克隆音色 TTS（CosyVoice3）",
       "category": "skill",
@@ -766,7 +1047,6 @@
           "path": "",
           "version": null,
           "warnings": [
-            "platform_specific_scripts",
             "credentials_may_be_required",
             "backend_platform_requirements"
           ]
@@ -775,14 +1055,24 @@
       "defaultBranch": "main",
       "license": "NOASSERTION",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1344240164
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-08-24T10:16:29Z",
+        "treeSha": "caa827e8cbb11ecc9c331f313a6f42a2f59bf7bc",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/ppt-studio",
+      "repositoryId": 1377223201,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/ppt-studio",
       "description": "离线 python-pptx 建 PPT/幻灯片/海报，含 OMML 公式渲染",
       "category": "skill",
@@ -795,7 +1085,6 @@
           "path": "",
           "version": "3.2.0",
           "warnings": [
-            "runtime_dependencies",
             "credentials_may_be_required"
           ]
         }
@@ -803,14 +1092,24 @@
       "defaultBranch": "main",
       "license": null,
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1377223201
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:36Z",
+        "treeSha": "88564b253f0f51294379eb09905fd8259edcd2c9",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/qqmusic-decrypt",
+      "repositoryId": 1363041475,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/qqmusic-decrypt",
       "description": "QQ音乐加密音频解密为 FLAC/OGG/MP3 个人备份",
       "category": "skill",
@@ -828,14 +1127,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1363041475
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:42Z",
+        "treeSha": "2982b7f6ef5632d7299d87912679047b377305e7",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/relay-studio-media",
+      "repositoryId": 1336372200,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/relay-studio-media",
       "description": "经 Relay Studio 代理生图/生视频，按能力路由模型",
       "category": "skill",
@@ -855,14 +1164,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1336372200
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:45Z",
+        "treeSha": "f2ee2c23ef559a2c9fd791417c48a32f39235cdb",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/remotion-video",
+      "repositoryId": 1299548053,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/remotion-video",
       "description": "SRT 字幕生成 Remotion 编程视频（MCP Server + 异步队列 + TTS）",
       "category": "skill",
@@ -883,14 +1202,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1299548053
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-08-24T18:18:15Z",
+        "treeSha": "0bba2351bf8c5a1b3cc79ef67e9a3131fec2749e",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/remove-checkerboard",
+      "repositoryId": 1314274969,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/remove-checkerboard",
       "description": "去掉假透明棋盘格/白底，产出真透明 PNG（BiRefNet/rembg）",
       "category": "skill",
@@ -910,14 +1239,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1314274969
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:45Z",
+        "treeSha": "ac237bc158e1586c4b15a304a0dabfcf3becab72",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/research-paper-hub",
+      "repositoryId": 1375690899,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/research-paper-hub",
       "description": "科研任务总入口：文献/精读/实验/写作/审稿/rebuttal 路由到 30 个 playbook",
       "category": "skill",
@@ -937,14 +1276,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1375690899
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:45Z",
+        "treeSha": "9ee9d0eadc1adf45d53d18d877313b08cc4998d7",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/research-visual-analytics",
+      "repositoryId": 1393366418,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/research-visual-analytics",
       "description": "设计/审查科研可视分析工作区（编码正确性、联动契约、统计完整性）",
       "category": "skill",
@@ -967,14 +1316,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1393366418
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-09-28T17:15:40Z",
+        "treeSha": "0f21838fe6530aecb0de1097feea7c6f2a528306",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/surge-publish",
+      "repositoryId": 1304250265,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/surge-publish",
       "description": "静态项目发布到 surge.sh，非交互、支持回滚",
       "category": "skill",
@@ -994,14 +1353,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1304250265
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:47Z",
+        "treeSha": "7bf3d69a88c98f92d2079c1d099b5bb6c76d51d9",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/typora-html-enhancer",
+      "repositoryId": 1286888102,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/typora-html-enhancer",
       "description": "Typora 导出的 HTML 加目录侧栏/多主题/进度条",
       "category": "skill",
@@ -1019,14 +1388,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1286888102
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-07-27T21:16:47Z",
+        "treeSha": "204d9fa7f44974353e14aa6e0365a33efc5b33ca",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/visualization-innovation",
+      "repositoryId": 1393365522,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/visualization-innovation",
       "description": "图表二创、设计新视图、多图联动创新、评估 novelty 边界",
       "category": "skill",
@@ -1049,14 +1428,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1393365522
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-09-28T17:15:31Z",
+        "treeSha": "5eb7d938f4f06c6d1ebfcd419f5e26ad5e334917",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/whiteboard-video",
+      "repositoryId": 1314273706,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/whiteboard-video",
       "description": "生成白板手绘讲解视频，三种模式",
       "category": "skill",
@@ -1076,14 +1465,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1314273706
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-08-24T18:17:01Z",
+        "treeSha": "a25ea8334bec116cbf52355200860f8caeca4d64",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/wsl-operations",
+      "repositoryId": 1403450329,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/wsl-operations",
       "description": "从 Windows 操作 WSL：安装、配置、修复、CUDA/ML 实验、健康检查时",
       "category": "skill",
@@ -1096,7 +1495,6 @@
           "path": "",
           "version": "1.0.0",
           "warnings": [
-            "platform_specific_scripts",
             "credentials_may_be_required",
             "backend_platform_requirements"
           ]
@@ -1105,15 +1503,24 @@
       "defaultBranch": "main",
       "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
       "registration": "curated",
-      "repositoryId": 1403450329
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-10-03T17:12:42Z",
+        "treeSha": "cb8098b370e976dffbf3cb0221903a619902f7b8",
+        "warnings": []
+      }
     },
     {
       "id": "techdou-cli/zcode-delegate",
       "repositoryId": 1434706663,
+      "ownerId": 365193178,
       "url": "https://github.com/techdou-cli/zcode-delegate",
       "description": "通过本机 ZCode 委派边界清楚的开发和审查任务。",
       "category": "skill",
@@ -1126,18 +1533,27 @@
           "path": "",
           "version": "0.3.0",
           "warnings": [
-            "credentials_may_be_required"
+            "credentials_may_be_required",
+            "self_update_metadata"
           ]
         }
       ],
       "defaultBranch": "main",
-      "license": null,
+      "license": "MIT",
       "archived": false,
+      "fork": false,
       "legacy": false,
       "upstream": null,
       "audit": "ready",
-      "registration": "curated"
+      "registration": "curated",
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-11-26T13:45:49Z",
+        "treeSha": "ece555cba6c57a1ae0aded9fcf0389cd5a89009c",
+        "warnings": []
+      }
     }
-  ],
-  "scope": "techdou-open-source-skills-v1"
+  ]
 }
