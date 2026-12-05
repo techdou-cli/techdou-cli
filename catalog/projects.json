@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T13:19:39.222Z",
+  "generatedAt": "2026-12-05T21:56:02.982Z",
   "source": "Public standalone skills in the TechDou GitHub organization",
   "projects": [
     {
@@ -35,8 +35,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:29Z",
-        "treeSha": "530a1c0f78e9caa2f2bfac1788ecad389fa49eb6",
+        "pushedAt": "2026-12-05T18:56:46Z",
+        "treeSha": "9a0383b9909d9be300dcfa18d35c2cb1c32dac1e",
         "warnings": []
       }
     },
@@ -70,8 +70,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:29Z",
-        "treeSha": "5258b918f170fe1501f84f6eba078d43a0465135",
+        "pushedAt": "2026-12-05T18:54:27Z",
+        "treeSha": "34edcb36374f31c5aedda411d2351573a4fe6037",
         "warnings": []
       }
     },
@@ -107,8 +107,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:29Z",
-        "treeSha": "6c026c330a82abb30ebe411c8b031c56f4b6049c",
+        "pushedAt": "2026-12-05T18:54:28Z",
+        "treeSha": "70c46f51ccb2ac257833bcd1eeb0447b92f5f94e",
         "warnings": []
       }
     },
@@ -144,8 +144,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-03T18:09:51Z",
-        "treeSha": "e33bf397e266153aa4cd0f795b44c674aea26de8",
+        "pushedAt": "2026-12-05T18:54:28Z",
+        "treeSha": "65e8b9ca6b4e6706ee29126c7ba29740f872c7c9",
         "warnings": []
       }
     },
@@ -181,8 +181,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:28Z",
-        "treeSha": "8f06d115a6ffb860d5c496a730d2f9bee0ef204e",
+        "pushedAt": "2026-12-05T18:42:39Z",
+        "treeSha": "35ecf85a912ec5a524b276ca1048515350a8939c",
         "warnings": []
       }
     },
@@ -216,8 +216,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-26T18:10:39Z",
-        "treeSha": "3c18f1f6d6981015f1208440f0fc1d7093e2e42d",
+        "pushedAt": "2026-12-05T18:54:27Z",
+        "treeSha": "9e9bcf0e2c7a9e99fbd957718566c96b184e3a0c",
         "warnings": []
       }
     },
@@ -254,8 +254,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-26T18:10:43Z",
-        "treeSha": "5d04573c7173a8b7064ae932b9ee6fe00efaaa91",
+        "pushedAt": "2026-12-05T18:54:27Z",
+        "treeSha": "9c723f0cde24b52e8d5b599bd53df6ae1ef7d9fe",
         "warnings": []
       }
     },
@@ -291,8 +291,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:29Z",
-        "treeSha": "17e2a0d87cd26e11d96f5c6b4752df986726cbef",
+        "pushedAt": "2026-12-05T18:54:35Z",
+        "treeSha": "7a3e403d8f2e2295067db3bda6b6fd9585dacd3d",
         "warnings": []
       }
     },
@@ -328,8 +328,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:31Z",
-        "treeSha": "3945f225c3a8f98c1c14bef77a7fff7c27864224",
+        "pushedAt": "2026-12-05T19:01:23Z",
+        "treeSha": "9aa911119a922faeca4b592d29f6b74903a01f29",
         "warnings": []
       }
     },
@@ -365,8 +365,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-26T18:10:54Z",
-        "treeSha": "089a3ff92fb17a5bfe2f2ef3e8b72521c206973d",
+        "pushedAt": "2026-12-05T18:56:46Z",
+        "treeSha": "43d3266a875bd021fd8580c1026a54ba166031d1",
         "warnings": []
       }
     },
@@ -400,8 +400,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:33Z",
-        "treeSha": "47f3297b5f5d0e517459614554c822ae2ab4d5b3",
+        "pushedAt": "2026-12-05T18:54:35Z",
+        "treeSha": "dd582a3759ef206828913654fce0ca40caa015d5",
         "warnings": []
       }
     },
@@ -419,10 +419,8 @@
         {
           "name": "douip-illustrations",
           "path": "",
-          "version": "2.1.0",
-          "warnings": [
-            "credentials_may_be_required"
-          ]
+          "version": "2.2.0",
+          "warnings": []
         }
       ],
       "defaultBranch": "main",
@@ -437,8 +435,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-08-09T11:52:01Z",
-        "treeSha": "56a8281698967222e313d58f31a7271fa2848c46",
+        "pushedAt": "2026-12-05T17:41:41Z",
+        "treeSha": "387918e350326ec2386f141c2347642d96a2c825",
         "warnings": []
       }
     },
@@ -475,8 +473,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:41Z",
-        "treeSha": "659a040de5f390c684a35b08a2e7a2dffa24a754",
+        "pushedAt": "2026-12-05T18:56:47Z",
+        "treeSha": "d8c7d85808cc064f405576fba4effdd23839294d",
         "warnings": []
       }
     },
@@ -510,8 +508,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-08-09T11:51:53Z",
-        "treeSha": "04ea58332450f15c1345a1c83847b24381f67484",
+        "pushedAt": "2026-12-05T18:54:38Z",
+        "treeSha": "fd582ff8213d68d845125c897ed0fd5a5fa385c1",
         "warnings": []
       }
     },
@@ -547,8 +545,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-03T17:12:59Z",
-        "treeSha": "ec872bb8f92fb7269faadc86b2e8dc7d0aaef2a9",
+        "pushedAt": "2026-12-05T18:54:38Z",
+        "treeSha": "27794d6f1e12ebbc250620d437605a06a8849b66",
         "warnings": []
       }
     },
@@ -585,8 +583,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-27T04:23:07Z",
-        "treeSha": "9b4af31f3e08d21e39768f1355ac5621e0a294bb",
+        "pushedAt": "2026-12-05T18:54:45Z",
+        "treeSha": "34884604028ae3ce3fca0f53157cf04b93418c39",
         "warnings": []
       }
     },
@@ -622,8 +620,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:30:59Z",
-        "treeSha": "f3455a0be4eaa3491666d47aa641631fb02f8640",
+        "pushedAt": "2026-12-05T18:54:50Z",
+        "treeSha": "84a40201d8207f23e933c35824660dbb10036f88",
         "warnings": []
       }
     },
@@ -660,8 +658,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:37Z",
-        "treeSha": "dead87a96cb581819c79d5ce9403720b1891e04b",
+        "pushedAt": "2026-12-05T18:54:44Z",
+        "treeSha": "2738800a604d33695d608809c4c9f1419686a9c7",
         "warnings": []
       }
     },
@@ -695,8 +693,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:00:56Z",
-        "treeSha": "4816884a88993a21d64217369f3c03233861c467",
+        "pushedAt": "2026-12-05T18:56:47Z",
+        "treeSha": "3c03774e17d006ba6ebd434f37b4dca6cc085a4d",
         "warnings": []
       }
     },
@@ -730,8 +728,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-26T18:14:11Z",
-        "treeSha": "112652aeab9896ab2fc4241b5ee4d04518bf74ee",
+        "pushedAt": "2026-12-05T18:56:55Z",
+        "treeSha": "489bc01ed957994ae23e82b3b0b8fc25187cccd8",
         "warnings": []
       }
     },
@@ -768,8 +766,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:16:30Z",
-        "treeSha": "6ec01cbfe48ed977d03e7829b6e1d988996c4cc4",
+        "pushedAt": "2026-12-05T18:54:47Z",
+        "treeSha": "e580de998ac7955d495f4abd67280c2477b392c6",
         "warnings": []
       }
     },
@@ -805,8 +803,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:37Z",
-        "treeSha": "97e66744fb7238a3ba1610058847ca089450e0d2",
+        "pushedAt": "2026-12-05T18:54:47Z",
+        "treeSha": "6ac0435736faff08f8fa5b66cf52ac84ade67658",
         "warnings": []
       }
     },
@@ -843,8 +841,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:38Z",
-        "treeSha": "a96353d47da21450300b3699b138d9f61a3d6a14",
+        "pushedAt": "2026-12-05T18:54:52Z",
+        "treeSha": "c36ec6401e78b4da1f48ac1f772bc06c8829ce95",
         "warnings": []
       }
     },
@@ -880,8 +878,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:17:01Z",
-        "treeSha": "c2a86a8f95c5e6da998e04e0f7bb746950e7ec6f",
+        "pushedAt": "2026-12-05T18:54:56Z",
+        "treeSha": "25be73a3c41039c9bafb480d9fa024f7704a2f65",
         "warnings": []
       }
     },
@@ -915,8 +913,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:16:57Z",
-        "treeSha": "e4dde66d9ccd545720cf37cd93333bb796ef9496",
+        "pushedAt": "2026-12-05T18:57:00Z",
+        "treeSha": "98bf6061658affab09b330b4d8d73496d81798aa",
         "warnings": []
       }
     },
@@ -952,8 +950,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:16:42Z",
-        "treeSha": "2274686caa425a35620a3b3799cbbc7367be1ac7",
+        "pushedAt": "2026-12-05T18:54:56Z",
+        "treeSha": "24731495ceead51d4eba24ace1298ef64e7aa7b0",
         "warnings": []
       }
     },
@@ -989,8 +987,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-25T17:34:39Z",
-        "treeSha": "7ca4642b42c77ce32c638591292f1527c343850d",
+        "pushedAt": "2026-12-05T18:42:45Z",
+        "treeSha": "b6193bab59fc794f3da139c335394e4b1449b6a3",
         "warnings": []
       }
     },
@@ -1026,8 +1024,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:16:34Z",
-        "treeSha": "23ce1fa31b48492ab05808f5ae62ecafc4d4917b",
+        "pushedAt": "2026-12-05T18:54:59Z",
+        "treeSha": "625a09abd57e95ebbf78b1ec05d35d9b39a7419b",
         "warnings": []
       }
     },
@@ -1064,8 +1062,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-08-24T10:16:29Z",
-        "treeSha": "caa827e8cbb11ecc9c331f313a6f42a2f59bf7bc",
+        "pushedAt": "2026-12-05T18:54:58Z",
+        "treeSha": "842eb21dc2fe1b444b5e4d99561ae88b44b82cdc",
         "warnings": []
       }
     },
@@ -1101,8 +1099,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:36Z",
-        "treeSha": "88564b253f0f51294379eb09905fd8259edcd2c9",
+        "pushedAt": "2026-12-05T18:55:01Z",
+        "treeSha": "070d745985e7f280a516b7b1e9e7533f035a1ab4",
         "warnings": []
       }
     },
@@ -1136,8 +1134,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:42Z",
-        "treeSha": "2982b7f6ef5632d7299d87912679047b377305e7",
+        "pushedAt": "2026-12-05T18:57:01Z",
+        "treeSha": "009935b89340d3bd804712fa7945a8348ddc1f4e",
         "warnings": []
       }
     },
@@ -1173,8 +1171,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:45Z",
-        "treeSha": "f2ee2c23ef559a2c9fd791417c48a32f39235cdb",
+        "pushedAt": "2026-12-05T18:55:07Z",
+        "treeSha": "8a3fdeaba29e79efcc51f20f0b39f5196723e2d9",
         "warnings": []
       }
     },
@@ -1211,8 +1209,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-08-24T18:18:15Z",
-        "treeSha": "0bba2351bf8c5a1b3cc79ef67e9a3131fec2749e",
+        "pushedAt": "2026-12-05T18:55:06Z",
+        "treeSha": "af4833a8d1a7761818ecf7af283c9925d625f712",
         "warnings": []
       }
     },
@@ -1248,8 +1246,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:45Z",
-        "treeSha": "ac237bc158e1586c4b15a304a0dabfcf3becab72",
+        "pushedAt": "2026-12-05T18:55:07Z",
+        "treeSha": "bc568528d5823746952a9847eeb03394564841af",
         "warnings": []
       }
     },
@@ -1285,8 +1283,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:45Z",
-        "treeSha": "9ee9d0eadc1adf45d53d18d877313b08cc4998d7",
+        "pushedAt": "2026-12-05T18:58:59Z",
+        "treeSha": "721857fe9fbde6462962c7c97a12a6db2923cb7f",
         "warnings": []
       }
     },
@@ -1325,8 +1323,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-09-28T17:15:40Z",
-        "treeSha": "0f21838fe6530aecb0de1097feea7c6f2a528306",
+        "pushedAt": "2026-12-05T18:55:12Z",
+        "treeSha": "fd5896b7598a108a545a180852a6dd7937e44d8e",
         "warnings": []
       }
     },
@@ -1362,8 +1360,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:47Z",
-        "treeSha": "7bf3d69a88c98f92d2079c1d099b5bb6c76d51d9",
+        "pushedAt": "2026-12-05T18:55:15Z",
+        "treeSha": "d8fa08a764069905fc1671ec0df27b4c2fb48e4c",
         "warnings": []
       }
     },
@@ -1397,8 +1395,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-07-27T21:16:47Z",
-        "treeSha": "204d9fa7f44974353e14aa6e0365a33efc5b33ca",
+        "pushedAt": "2026-12-05T18:55:16Z",
+        "treeSha": "816bfdda2e8bafeaf06c186636949eecbf386144",
         "warnings": []
       }
     },
@@ -1437,8 +1435,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-09-28T17:15:31Z",
-        "treeSha": "5eb7d938f4f06c6d1ebfcd419f5e26ad5e334917",
+        "pushedAt": "2026-12-05T18:55:17Z",
+        "treeSha": "c4995ff6cee3f0f0e177915f248757854b6fa10f",
         "warnings": []
       }
     },
@@ -1474,8 +1472,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-08-24T18:17:01Z",
-        "treeSha": "a25ea8334bec116cbf52355200860f8caeca4d64",
+        "pushedAt": "2026-12-05T18:55:25Z",
+        "treeSha": "bd73ea0ef11b9cec991c7f5df1ca4ddb534c2540",
         "warnings": []
       }
     },
@@ -1512,8 +1510,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-10-03T17:12:42Z",
-        "treeSha": "cb8098b370e976dffbf3cb0221903a619902f7b8",
+        "pushedAt": "2026-12-05T18:42:39Z",
+        "treeSha": "f6df67083e17a16daa2ce8a7fcd786e74f0fe114",
         "warnings": []
       }
     },
@@ -1550,8 +1548,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-11-26T13:45:49Z",
-        "treeSha": "ece555cba6c57a1ae0aded9fcf0389cd5a89009c",
+        "pushedAt": "2026-12-05T18:55:26Z",
+        "treeSha": "4c73818c046207e2a1208e82b74fff08125f12e8",
         "warnings": []
       }
     }
