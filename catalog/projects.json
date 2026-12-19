@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T21:56:02.982Z",
+  "generatedAt": "2026-12-19T08:09:04.608Z",
   "source": "Public standalone skills in the TechDou GitHub organization",
   "projects": [
     {
@@ -880,6 +880,41 @@
         "branch": "main",
         "pushedAt": "2026-12-05T18:54:56Z",
         "treeSha": "25be73a3c41039c9bafb480d9fa024f7704a2f65",
+        "warnings": []
+      }
+    },
+    {
+      "id": "techdou-cli/nenu-thesis-format",
+      "repositoryId": 1503002964,
+      "ownerId": 365193178,
+      "url": "https://github.com/techdou-cli/nenu-thesis-format",
+      "description": "东北师范大学硕博学位论文排版与审查 Agent Skill，支持自然科学、人文社科和英文模板、Word 生成、交叉引用与格式核查。",
+      "category": "skill",
+      "tags": [],
+      "skills": [
+        {
+          "name": "nenu-thesis-format",
+          "path": "",
+          "version": "2.0.0",
+          "warnings": [
+            "credentials_may_be_required"
+          ]
+        }
+      ],
+      "defaultBranch": "main",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "legacy": false,
+      "upstream": null,
+      "audit": "ready",
+      "registration": "organization",
+      "discovery": {
+        "status": "complete",
+        "rootOnly": true,
+        "branch": "main",
+        "pushedAt": "2026-12-19T08:01:54Z",
+        "treeSha": "f41a241ad20ea537014a55a7e8eaa78b0929547d",
         "warnings": []
       }
     },
