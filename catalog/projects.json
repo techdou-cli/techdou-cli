@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T08:09:04.608Z",
+  "generatedAt": "2026-12-19T14:17:06.497Z",
   "source": "Public standalone skills in the TechDou GitHub organization",
   "projects": [
     {
@@ -895,7 +895,7 @@
         {
           "name": "nenu-thesis-format",
           "path": "",
-          "version": "2.0.0",
+          "version": "2.0.2",
           "warnings": [
             "credentials_may_be_required"
           ]
@@ -913,8 +913,8 @@
         "status": "complete",
         "rootOnly": true,
         "branch": "main",
-        "pushedAt": "2026-12-19T08:01:54Z",
-        "treeSha": "f41a241ad20ea537014a55a7e8eaa78b0929547d",
+        "pushedAt": "2026-12-19T10:14:27Z",
+        "treeSha": "418e92fed988e56fd39a3695137168606593ee3c",
         "warnings": []
       }
     },
